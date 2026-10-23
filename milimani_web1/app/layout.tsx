@@ -1,8 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Lexend, Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 const lexend = Lexend({
   subsets: ["latin"],
@@ -16,37 +17,106 @@ const inter = Inter({
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  themeColor: "#b91c1c",
+  width: "device-width",
+  initialScale: 1,
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://milimaniacademy.ac.ke"),
-  title: "Milimani Kitengela Junior Academy | Excellence in Education",
+  title: {
+    default: "Milimani Kitengela Junior Academy | Best Private CBC School in Kitengela",
+    template: "%s | Milimani Kitengela Junior Academy",
+  },
   description:
-    "Milimani Kitengela Junior Academy offers holistic, child-centred Kindergarten, Primary School (Grade 1-6), and Junior Secondary (Grade 7-9 JSS) education in Kitengela.",
+    "Milimani Kitengela Junior Academy is a top-ranking private school in Kitengela, Kajiado County, Kenya offering holistic Competency-Based Curriculum (CBC) from Reception Class (3 yrs+), Kindergarten (PP1 & PP2), Primary (Grade 1-6), to Junior Secondary School (Grade 7-9 JSS). Modern science & computer labs, dedicated bus fleet, and championship chess club.",
   keywords: [
-    "Milimani Academy",
     "Milimani Kitengela Junior Academy",
-    "Kitengela Schools",
-    "Kindergarten Kitengela",
-    "JSS Kitengela",
-    "Primary School Kitengela",
-    "Reception Class Kitengela",
+    "Milimani Academy Kitengela",
+    "Best school in Kitengela",
+    "Top private schools in Kitengela",
+    "Best primary school in Kitengela",
+    "Junior Secondary School JSS Kitengela",
+    "Kindergarten in Kitengela",
+    "Reception Class Kitengela 3 years",
+    "CBC schools in Kajiado County",
+    "Affordable private school Kitengela",
+    "Kitengela school transport bus",
+    "National chess champions school Kenya",
+    "Kitengela academy campus photos",
+    "Best junior academy Kenya",
+    "Milimani Academy fees",
+    "Milimani Academy admissions 2026",
   ],
-  authors: [{ name: "Milimani Kitengela Junior Academy" }],
+  authors: [{ name: "Milimani Kitengela Junior Academy", url: "https://milimaniacademy.ac.ke" }],
+  creator: "Milimani Kitengela Junior Academy",
+  publisher: "Milimani Kitengela Junior Academy",
+  category: "Education",
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+      index: true,
+      follow: true,
+      noimageindex: false,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
-    title: "Milimani Kitengela Junior Academy | Admission in Progress",
+    title: "Milimani Kitengela Junior Academy | Excellence in Education",
     description:
-      "A gentle start to learning for children from 3 years. Quality CBC education, co-curricular activities, digital learning & affordable fees.",
+      "Premier private CBC school in Kitengela. Holistic early years reception class (3 yrs+), primary school, and Junior Secondary (JSS) with STEM science laboratories and dedicated bus fleet.",
     url: "https://milimaniacademy.ac.ke",
     siteName: "Milimani Kitengela Junior Academy",
-    images: [
-      {
-        url: "/assets/images/logo3.png",
-        width: 800,
-        height: 600,
-        alt: "Milimani Kitengela Junior Academy Logo",
-      },
-    ],
     locale: "en_KE",
     type: "website",
+    images: [
+      {
+        url: "/milimani-photos/campus-building-wide.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Modern Tuition Complex and Campus Grounds in Kitengela",
+      },
+      {
+        url: "/milimani-photos/main-gate.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Secure Main Gate Entrance",
+      },
+      {
+        url: "/milimani-photos/kindergarten-playground.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Early Childhood Play Park",
+      },
+      {
+        url: "/milimani-photos/transport-fleet-buses.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy School Bus Fleet",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Milimani Kitengela Junior Academy | Best Private School in Kitengela",
+    description:
+      "Nurturing future leaders in Kitengela, Kajiado County. Quality CBC Kindergarten, Primary, and Junior Secondary School (JSS). Admission in Progress for 2026.",
+    images: ["/milimani-photos/campus-building-wide.jpg"],
+  },
+  other: {
+    "geo.region": "KE-28",
+    "geo.placename": "Kitengela, Kajiado County, Kenya",
+    "geo.position": "-1.4727;36.9583",
+    "ICBM": "-1.4727, 36.9583",
+    "format-detection": "telephone=yes",
   },
 };
 
@@ -57,6 +127,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${lexend.variable} ${inter.variable}`}>
+      <head>
+        <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+        <JsonLd />
+      </head>
       <body className="flex flex-col min-h-screen font-sans bg-brand-cream text-brand-charcoal antialiased">
         <Header />
         <main className="flex-grow">{children}</main>

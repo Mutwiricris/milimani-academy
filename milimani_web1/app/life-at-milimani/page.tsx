@@ -17,9 +17,34 @@ import {
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Life at Milimani | Student Experience & Community Culture",
+  title: "Life at Milimani | Student Culture, Leadership & Daily Routine",
   description:
-    "Explore student life at Milimani Kitengela Junior Academy: daily timetables, student leadership council, cultural events, community service, and peer mentorship.",
+    "Experience student life at Milimani Kitengela Junior Academy: daily school timetables, student leadership council, cultural festivals, community service, and peer mentorship in Kitengela.",
+  keywords: [
+    "Student life in Kitengela schools",
+    "School daily routine Kitengela",
+    "Student leadership council Kitengela",
+    "Cultural events schools Kenya",
+    "Life at Milimani Junior Academy",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/life-at-milimani",
+  },
+  openGraph: {
+    title: "Life at Milimani | Student Experience & Community Culture",
+    description:
+      "Where academic rigor meets friendship, leadership, cultural celebration, and character development in Kitengela.",
+    url: "https://milimaniacademy.ac.ke/life-at-milimani",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/campus-aerial-view.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Student Community and Campus Courtyard",
+      },
+    ],
+  },
 };
 
 export default function LifeAtMilimaniPage() {
@@ -37,7 +62,7 @@ export default function LifeAtMilimaniPage() {
     {
       title: "Vibrant Student Community & Peer Mentorship",
       category: "School Culture & Social Growth",
-      image: "/assets/images/school-life/life/community.jpg",
+      image: "/milimani-photos/campus-aerial-view.jpg",
       description:
         "Student life at Milimani is filled with energy, friendship, and mutual respect. We cultivate a warm, family-like environment where pupils learn to collaborate, resolve conflicts amicably, and support one another. Older pupils serve as 'Big Brothers and Sisters' to guide younger learners during breaks and school events.",
       features: [
@@ -51,7 +76,7 @@ export default function LifeAtMilimaniPage() {
     {
       title: "Student Leadership & Prefects Council",
       category: "Civic Duty & Responsibility",
-      image: "/assets/images/resource/1.png",
+      image: "/milimani-photos/assembly-quadrangle.jpg",
       description:
         "Developing tomorrow's leaders today. Our democratic student council allows learners to run for leadership positions such as Head Prefect, Academic Captain, Sports Captain, Environmental Officer, and Sanitation Captain. Prefects are trained in communication, organization, and peer conflict resolution.",
       features: [
@@ -65,7 +90,7 @@ export default function LifeAtMilimaniPage() {
     {
       title: "Cultural Celebrations & Creative Arts Days",
       category: "Heritage & Expressive Arts",
-      image: "/assets/images/resource/2.png",
+      image: "/milimani-photos/kindergarten-classroom-boards.jpg",
       description:
         "We celebrate Kenya's rich cultural diversity and international heritage. Annual events such as Cultural Day, Talent Shows, Music Festivals, and Drama Nights showcase traditional dances, songs, costumes, drama plays, and culinary dishes prepared by our school community.",
       features: [
@@ -79,7 +104,7 @@ export default function LifeAtMilimaniPage() {
     {
       title: "Community Outreach & Social Responsibility",
       category: "Service Learning & Empathy",
-      image: "/assets/images/resource/3.png",
+      image: "/milimani-photos/main-gate.jpg",
       description:
         "Learning empathy through action. Our students regularly participate in community service projects, including visiting local children's homes, tree planting in Kitengela, environmental cleanup drives, and food donation campaigns during holidays.",
       features: [
@@ -174,6 +199,7 @@ export default function LifeAtMilimaniPage() {
                 src={pillar.image}
                 alt={pillar.title}
                 fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute top-4 left-4">

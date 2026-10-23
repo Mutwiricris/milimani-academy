@@ -16,9 +16,35 @@ import { ReceptionIntakeCard } from "@/components/ui/ReceptionIntakeCard";
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Kindergarten & Reception Class | Milimani Kitengela Junior Academy",
+  title: "Kindergarten & Reception Class Intake | Best Early Childhood Education Kitengela",
   description:
-    "Explore our early childhood development, kindergarten, and reception class program for children from 3 years at Milimani Academy Kitengela.",
+    "Top-rated Kindergarten & Reception Class program in Kitengela for children from 3 years old. Play-based CBC early learning, motor skills development, dedicated play park, and no school uniform required for 3-year-olds.",
+  keywords: [
+    "Kindergarten in Kitengela",
+    "Best nursery school Kitengela",
+    "Reception Class Kitengela 3 years",
+    "Early childhood development Kitengela",
+    "PP1 PP2 admission Kitengela",
+    "Play-based learning school Kitengela",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/academics/kindergarten",
+  },
+  openGraph: {
+    title: "Kindergarten & Reception Class | Milimani Kitengela Junior Academy",
+    description:
+      "A gentle start to learning for children from 3 years old in Kitengela. Safe play park, dedicated early childhood educators, and affordable fees.",
+    url: "https://milimaniacademy.ac.ke/academics/kindergarten",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/kindergarten-playground.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Kindergarten Outdoor Play Park",
+      },
+    ],
+  },
 };
 
 export default function KindergartenPage() {
@@ -26,25 +52,25 @@ export default function KindergartenPage() {
     {
       title: "Language Activities & Early Phonics",
       desc: "Developing vocabulary, listening comprehension, letter recognition, and speech articulation through storytelling, songs, and interactive flashcards.",
-      image: "/assets/images/academics/kindergarten/reception.png",
+      image: "/milimani-photos/kindergarten-classroom-boards.jpg",
       items: ["Phonics letter sounds & recognition", "Vocabulary building through picture stories", "Listening comprehension & rhyme recitations"],
     },
     {
       title: "Mathematical & Logical Reasoning",
       desc: "Building number sense, counting skills, shape recognition, patterns, and basic sorting exercises using hands-on counting blocks and tactile learning kits.",
-      image: "/assets/images/academics/kindergarten/play.png",
+      image: "/milimani-photos/kindergarten-classroom-tables.jpg",
       items: ["Number recognition 1 - 50", "Basic shapes, colors & pattern sorting", "Simple measurement & spatial awareness"],
     },
     {
       title: "Psychomotor & Outdoor Creative Arts",
       desc: "Fine and gross motor skills development through play dough modeling, coloring, outdoor games, climbing structures, and physical coordination drills.",
-      image: "/assets/images/resource/2.png",
+      image: "/milimani-photos/kindergarten-playground.jpg",
       items: ["Fine motor skills (Pencil grip, cutting & coloring)", "Gross motor skills (Climbing, balancing, sprinting)", "Creative drawing, finger painting & craft modeling"],
     },
     {
       title: "Environmental & Social Values",
       desc: "Learning personal hygiene, etiquette, sharing, environmental care, and spiritual values in a warm, friendly classroom environment.",
-      image: "/assets/images/resource/3.png",
+      image: "/milimani-photos/kindergarten-multimedia-room.jpg",
       items: ["Personal hygiene & handwashing routines", "Social manners, empathy & turn-taking", "Religious values & appreciation of nature"],
     },
   ];
@@ -97,6 +123,7 @@ export default function KindergartenPage() {
                     src={pillar.image}
                     alt={pillar.title}
                     fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover"
                   />
                 </div>

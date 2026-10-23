@@ -1,0 +1,30 @@
+# Robots.txt for Milimani Kitengela Junior Academy
+# Website: https://milimaniacademy.ac.ke
+
+User-agent: *
+Allow: /
+Allow: /milimani-photos/
+Allow: /assets/
+Allow: /hero-carousel/
+
+# Explicit Directives for Googlebot & Googlebot-Image
+User-agent: Googlebot
+Allow: /
+Allow: /milimani-photos/
+Allow: /assets/
+Allow: /hero-carousel/
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /milimani-photos/
+Allow: /assets/
+Allow: /hero-carousel/
+
+User-agent: Bingbot
+Allow: /
+Allow: /milimani-photos/
+Allow: /assets/
+Allow: /hero-carousel/
+
+# Sitemap Location
+Sitemap: https://milimaniacademy.ac.ke/sitemap.xml

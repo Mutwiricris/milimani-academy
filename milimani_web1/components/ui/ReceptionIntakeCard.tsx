@@ -37,25 +37,28 @@ export function ReceptionIntakeCard() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
         <div className="relative h-52 rounded-2xl overflow-hidden border-4 border-white shadow-lg group">
           <Image
-            src="/assets/images/resource/1.png"
-            alt="Reception Activity 1"
+            src="/milimani-photos/kindergarten-playground.jpg"
+            alt="Reception & Kindergarten Play Park"
             fill
+            sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-500"
           />
         </div>
         <div className="relative h-52 rounded-2xl overflow-hidden border-4 border-white shadow-lg group">
           <Image
-            src="/assets/images/resource/2.png"
-            alt="Reception Activity 2"
+            src="/milimani-photos/kindergarten-classroom-tables.jpg"
+            alt="Play-based Early Childhood Classroom"
             fill
+            sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-500"
           />
         </div>
         <div className="relative h-52 rounded-2xl overflow-hidden border-4 border-white shadow-lg group">
           <Image
-            src="/assets/images/resource/3.png"
-            alt="Reception Activity 3"
+            src="/milimani-photos/kindergarten-multimedia-room.jpg"
+            alt="Interactive Early Learning Multimedia Room"
             fill
+            sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-500"
           />
         </div>

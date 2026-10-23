@@ -29,6 +29,11 @@ export default function Error({
           <p className="text-sm text-gray-600 font-medium">
             We encountered a temporary loading error. Please try refreshing the page.
           </p>
+          {error?.message && (
+            <p className="text-xs text-red-600 bg-red-50 p-2.5 rounded-xl border border-red-200 font-mono text-left break-all">
+              {error.message}
+            </p>
+          )}
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">

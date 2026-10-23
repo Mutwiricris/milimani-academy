@@ -52,9 +52,10 @@ export function PosterAdmissionCard() {
         <div className="lg:col-span-4 relative flex justify-center">
           <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-brand-yellow/30 p-3 border-4 border-brand-red/30 shadow-xl overflow-hidden group">
             <Image
-              src="/assets/images/resource/1.png"
-              alt="Milimani Students Smiling"
+              src="/milimani-photos/main-gate.jpg"
+              alt="Milimani Kitengela Junior Academy Main Campus Gate"
               fill
+              sizes="(max-width: 640px) 256px, 320px"
               className="object-cover rounded-full group-hover:scale-105 transition-transform duration-500"
             />
           </div>

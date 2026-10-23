@@ -5,9 +5,34 @@ import { Laptop, Code, ShieldCheck, CheckCircle2, Sparkles, Globe, Cpu } from "l
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Digital Learning & Computer Hub | Milimani Kitengela Junior Academy",
+  title: "Digital Learning & Computer Hub | Coding & ICT Lab in Kitengela",
   description:
-    "Explore digital literacy, ICT workstations, Scratch coding, and e-learning resources at Milimani Kitengela Junior Academy.",
+    "Equipping students for the future: modern computer lab, Scratch coding, robotics, digital literacy curriculum, and safe high-speed internet at Milimani Kitengela Junior Academy.",
+  keywords: [
+    "Digital learning in Kitengela",
+    "School computer lab Kitengela",
+    "Scratch coding for kids Kenya",
+    "ICT education primary school Kitengela",
+    "Digital literacy CBC Kenya",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/digital-learning",
+  },
+  openGraph: {
+    title: "Digital Learning & Computer Hub | Milimani Kitengela Junior Academy",
+    description:
+      "Modern ICT lab, Scratch coding, and 21st-century digital literacy skills in Kitengela.",
+    url: "https://milimaniacademy.ac.ke/digital-learning",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/digital-coding-lab.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Digital ICT and Computer Coding Hub",
+      },
+    ],
+  },
 };
 
 export default function DigitalLearningPage() {
@@ -15,19 +40,19 @@ export default function DigitalLearningPage() {
     {
       title: "Workstation ICT Laboratory",
       desc: "Equipped with modern desktop computers, high-speed fiber connectivity, and dedicated workstations for every pupil during scheduled ICT lessons.",
-      image: "/assets/images/academics/digital/ict-lab.png",
+      image: "/milimani-photos/digital-coding-lab.jpg",
       items: ["Individual desktop stations per pupil", "High-speed fiber internet connection", "Child-safe content filters & firewall protection"],
     },
     {
       title: "Coding & Algorithmic Thinking",
       desc: "Introducing block-based programming (Scratch) and problem-solving logic to enable students to build their own interactive games, animations, and stories.",
-      image: "/assets/images/academics/digital/coding.png",
+      image: "/milimani-photos/kindergarten-multimedia-room.jpg",
       items: ["Scratch block coding & logic design", "Interactive animation & game development", "Introduction to HTML/Python for JSS"],
     },
     {
       title: "Digital Research & E-Learning",
       desc: "Integrating digital educational content across Science, Social Studies, and Mathematics to enhance visual learning and independent research.",
-      image: "/assets/images/resource/1.png",
+      image: "/milimani-photos/school-library.jpg",
       items: ["Interactive CBC educational video modules", "Digital encyclopedias & e-textbooks", "Safe web research skills"],
     },
   ];
@@ -59,7 +84,13 @@ export default function DigitalLearningPage() {
             >
               <div className="space-y-3">
                 <div className="relative h-48 w-full rounded-2xl overflow-hidden border border-gray-100">
-                  <Image src={f.image} alt={f.title} fill className="object-cover" />
+                  <Image
+                    src={f.image}
+                    alt={f.title}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    className="object-cover"
+                  />
                 </div>
                 <h3 className="text-xl font-extrabold text-brand-charcoal">{f.title}</h3>
                 <p className="text-sm text-gray-600 leading-relaxed font-medium">{f.desc}</p>

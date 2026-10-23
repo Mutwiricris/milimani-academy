@@ -5,9 +5,34 @@ import { Sparkles, Award, ShieldCheck, Heart, Users, CheckCircle2, Target, Eye }
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "About Our Academy | Milimani Kitengela Junior Academy",
+  title: "About Our Academy | Mission, Vision & History | Milimani Kitengela",
   description:
-    "Learn about Milimani Kitengela Junior Academy, our educational philosophy, mission, vision, values, and community impact in Kitengela.",
+    "Learn about Milimani Kitengela Junior Academy: our educational philosophy, CBC mission, vision, values, leadership, and our commitment to qualitative, child-centred education in Kitengela, Kajiado County.",
+  keywords: [
+    "About Milimani Kitengela Junior Academy",
+    "Kitengela school mission and vision",
+    "Best private academy in Kitengela",
+    "History of Milimani Academy Kitengela",
+    "School leadership Kitengela",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/about",
+  },
+  openGraph: {
+    title: "About Milimani Kitengela Junior Academy",
+    description:
+      "Nurturing mind, body, and character through qualitative CBC education in Kitengela, Kenya.",
+    url: "https://milimaniacademy.ac.ke/about",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/campus-panoramic.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Panoramic Campus Grounds",
+      },
+    ],
+  },
 };
 
 export default function AboutPage() {
@@ -76,7 +101,13 @@ export default function AboutPage() {
           </div>
 
           <div className="lg:col-span-5 relative h-80 sm:h-96 rounded-3xl overflow-hidden border-4 border-white shadow-poster">
-            <Image src="/assets/images/discover/about/campus.jpg" alt="Milimani Academy Campus" fill className="object-cover" />
+            <Image
+              src="/milimani-photos/campus-panoramic.jpg"
+              alt="Milimani Kitengela Junior Academy Campus"
+              fill
+              sizes="(max-width: 1024px) 100vw, 40vw"
+              className="object-cover"
+            />
           </div>
         </div>
       </section>
@@ -102,6 +133,107 @@ export default function AboutPage() {
               <p className="text-xs text-gray-600 font-medium leading-relaxed">{v.desc}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Real Campus Environment Tour */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div className="text-center max-w-2xl mx-auto space-y-2">
+          <span className="bg-brand-red/10 text-brand-red text-xs font-black uppercase px-4 py-1 rounded-full border border-brand-red/20">
+            Campus Infrastructure
+          </span>
+          <h2 className="text-3xl font-black text-brand-charcoal">
+            Our Learning Grounds in Pictures
+          </h2>
+          <p className="text-gray-600 text-sm">
+            Take a look at our secure school gates, well-maintained multi-story classroom blocks, assembly grounds, and dedicated play areas.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/main-gate.jpg"
+              alt="Milimani Kitengela Junior Academy Main Campus Gate Entrance in Kitengela"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <p className="font-bold text-sm">Secure Campus Main Entrance</p>
+              <p className="text-xs text-brand-yellow">Kitengela, Kajiado County</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/assembly-quadrangle.jpg"
+              alt="Milimani Kitengela Junior Academy Morning Assembly Quadrangle in Kitengela"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <p className="font-bold text-sm">Paved Morning Assembly Quadrangle</p>
+              <p className="text-xs text-brand-yellow">Daily devotions & student meetings</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/admin-wing.jpg"
+              alt="Milimani Kitengela Junior Academy Administration Wing and Reception Offices in Kitengela"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <p className="font-bold text-sm">Administration Wing & Flagpole</p>
+              <p className="text-xs text-brand-yellow">Offices & reception desk</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/kindergarten-playground.jpg"
+              alt="Milimani Kitengela Junior Academy Kindergarten Outdoor Adventure Play Park in Kitengela"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <p className="font-bold text-sm">Vibrant Early Years Playground</p>
+              <p className="text-xs text-brand-yellow">Slides, towers & soft sand play</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/jss-science-lab.jpg"
+              alt="Milimani Kitengela Junior Academy JSS Science and STEM Laboratory in Kitengela"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <p className="font-bold text-sm">Junior Secondary Science Labs</p>
+              <p className="text-xs text-brand-yellow">CBC physics, chemistry & biology</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/transport-fleet-buses.jpg"
+              alt="Milimani Kitengela Junior Academy School Bus Fleet and Transit Service in Kitengela"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <p className="font-bold text-sm">Modern Fleet of School Buses</p>
+              <p className="text-xs text-brand-yellow">Safe routes across Kitengela</p>
+            </div>
+          </div>
         </div>
       </section>
 

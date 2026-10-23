@@ -170,6 +170,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/gallery" className="hover:text-white transition-colors">
+                  Milimani Photo Gallery
+                </Link>
+              </li>
+              <li>
                 <Link href="/faq" className="hover:text-white transition-colors">
                   Frequently Asked Questions
                 </Link>

@@ -35,6 +35,12 @@ export function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Close mobile drawer on route transition
+  useEffect(() => {
+    setMobileMenuOpen(false);
+    setActiveDropdown(null);
+  }, [pathname]);
+
   const navLinks = [
     {
       name: "Discover Milimani",
@@ -164,7 +170,7 @@ export function Header() {
                   onMouseLeave={() => setActiveDropdown(null)}
                 >
                   <Link
-                    href={link.href}
+                    href={hasChildren ? link.children![0].href : link.href}
                     className={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-semibold transition-all ${
                       isActive
                         ? "text-brand-red bg-brand-red/5"

@@ -5,9 +5,34 @@ import { BookOpen, CheckCircle2, Award, GraduationCap, Sparkles, Laptop, Calcula
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Primary School (Grade 1 - 6) | Milimani Kitengela Junior Academy",
+  title: "Primary School (Grade 1 - 6) | Best CBC Primary in Kitengela",
   description:
-    "Discover lower and upper primary CBC education, subject breakdowns, continuous assessment, and digital learning at Milimani Kitengela Junior Academy.",
+    "Top CBC Primary School in Kitengela offering lower and upper primary education (Grade 1 - 6). Continuous formative assessment, computer science lab, national chess club, and well-equipped school library.",
+  keywords: [
+    "Primary school in Kitengela",
+    "Best CBC primary school Kitengela",
+    "Grade 1 to 6 Kitengela",
+    "Private primary school Kajiado",
+    "Milimani Academy primary school",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/academics/primary",
+  },
+  openGraph: {
+    title: "Primary School (Grade 1 - 6) | Milimani Kitengela Junior Academy",
+    description:
+      "Comprehensive CBC primary learning empowering learners with critical thinking, literacy, science, digital skills, and moral character in Kitengela.",
+    url: "https://milimaniacademy.ac.ke/academics/primary",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/primary-classroom-books.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy CBC Primary Classroom and Learning Desks",
+      },
+    ],
+  },
 };
 
 export default function PrimaryPage() {
@@ -23,7 +48,7 @@ export default function PrimaryPage() {
         "Psychomotor & Creative Arts",
         "Religious Education (CRE / IRE)",
       ],
-      image: "/assets/images/academics/primary/classroom.jpg",
+      image: "/milimani-photos/primary-classroom-books.jpg",
       badgeColor: "bg-brand-red text-white",
     },
     {
@@ -38,7 +63,7 @@ export default function PrimaryPage() {
         "Kiswahili Lugha na Insha",
         "Art, Craft & Music Education",
       ],
-      image: "/assets/images/academics/primary/learning.png",
+      image: "/milimani-photos/school-library.jpg",
       badgeColor: "bg-brand-blue text-white",
     },
   ];
@@ -74,6 +99,7 @@ export default function PrimaryPage() {
                 src={area.image}
                 alt={area.title}
                 fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover"
               />
               <div className="absolute top-4 left-4">

@@ -15,9 +15,35 @@ import {
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Campus Facilities | Milimani Kitengela Junior Academy",
+  title: "Campus Facilities & Infrastructure | Milimani Kitengela Junior Academy",
   description:
-    "Explore our state-of-the-art campus facilities: Computer Lab, JSS Science Labs, Library, Transport Fleet, Dining Hall, and Sports Fields.",
+    "Explore our modern campus facilities in Kitengela: STEM Science Lab, Digital Computer Hub, School Bus Fleet, Early Years Adventure Play Park, Grass Sports Grounds, and 24/7 Security.",
+  keywords: [
+    "School facilities in Kitengela",
+    "Kitengela school transport bus fleet",
+    "School computer lab Kitengela",
+    "School science laboratory Kitengela",
+    "Kindergarten playground Kitengela",
+    "Safe private school campus Kajiado",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/facilities",
+  },
+  openGraph: {
+    title: "Campus Facilities | Milimani Kitengela Junior Academy",
+    description:
+      "Modern tuition complex, STEM science labs, digital computing hub, school bus fleet, and extensive sports grounds in Kitengela.",
+    url: "https://milimaniacademy.ac.ke/facilities",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/transport-fleet-buses.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy School Bus Fleet and Logistics",
+      },
+    ],
+  },
 };
 
 export default function FacilitiesPage() {
@@ -25,7 +51,7 @@ export default function FacilitiesPage() {
     {
       title: "Computer Laboratory & Digital ICT Hub",
       category: "Digital Learning & STEM",
-      image: "/assets/images/school-life/facilities/ict-lab.jpg",
+      image: "/milimani-photos/digital-coding-lab.jpg",
       description:
         "Our digital ICT lab is equipped with modern desktop workstations, high-speed fiber internet connection, interactive touch displays, and child-filtered web access. Learners from Kindergarten to JSS receive structured hands-on computer literacy, Scratch programming logic, touch typing, and digital research instruction.",
       specs: [
@@ -39,7 +65,7 @@ export default function FacilitiesPage() {
     {
       title: "Junior Secondary (JSS) Science Laboratories",
       category: "Practical STEM Inquiry",
-      image: "/assets/images/school-life/facilities/science-lab.jpg",
+      image: "/milimani-photos/jss-science-lab.jpg",
       description:
         "Specifically designed to meet the rigorous practical demands of the Junior Secondary CBC science curriculum. Equipped for physics, chemistry, biology, and agricultural science experiments with safety fume hoods, microscopes, specimen sets, and chemical apparatus under instructor supervision.",
       specs: [
@@ -51,15 +77,15 @@ export default function FacilitiesPage() {
       badgeColor: "bg-brand-blue text-white",
     },
     {
-      title: "Multi-Resource Library & Digital Learning Center",
+      title: "Multi-Resource Library & Learning Center",
       category: "Literacy & Independent Research",
-      image: "/assets/images/school-life/facilities/library.jpg",
+      image: "/milimani-photos/school-library.jpg",
       description:
-        "A quiet, air-conditioned sanctuary fostering a lifelong love for reading. Featuring thousands of CBC-approved textbooks, storybooks, reference encyclopedias, children's fiction, and digital tablet readers for guided reading hours.",
+        "A quiet, air-conditioned sanctuary fostering a lifelong love for reading. Featuring thousands of CBC-approved textbooks, storybooks, reference encyclopedias, children's fiction, and guided reading areas.",
       specs: [
         "Over 5,000 CBC aligned textbooks & storybook titles",
         "Separate early-years reading corner with colorful seating",
-        "Digital tablet e-library access for advanced research",
+        "Wide collection of African folklore and children's literature",
         "Quiet study zones & group discussion tables",
       ],
       badgeColor: "bg-brand-green text-white",
@@ -68,7 +94,7 @@ export default function FacilitiesPage() {
       title: "School Transport Fleet",
       icon: Bus,
       category: "Safe & Timely Commute",
-      image: "/assets/images/school-life/facilities/transport.jpg",
+      image: "/milimani-photos/transport-fleet-buses.jpg",
       description:
         "We operate a fleet of modern, well-maintained school buses and vans equipped with speed governors, seatbelts for every child, first aid kits, and experienced, certified drivers accompanied by trained bus attendants for morning pickup and evening drop-offs across Kitengela and surrounding routes.",
       specs: [
@@ -80,32 +106,60 @@ export default function FacilitiesPage() {
       badgeColor: "bg-brand-yellow text-brand-charcoal",
     },
     {
-      title: "Hygienic Dining Hall & Commercial Kitchen",
-      category: "Nutrition & Health",
-      image: "/assets/images/resource/1.png",
+      title: "Kindergarten Outdoor Play Park",
+      category: "Early Childhood Motor Development",
+      image: "/milimani-photos/kindergarten-playground.jpg",
       description:
-        "Proper nutrition is essential for growing minds. Our spacious, sparkling clean dining hall serves freshly prepared, hot, balanced meals daily. Menus are carefully designed by nutritionists to include essential proteins, whole grains, fresh vegetables, and seasonal fruits.",
+        "A dedicated, brightly colored adventure playground with multi-level climbing towers, gentle slides, tunnels, and soft sand play designed to cultivate coordination, balance, and cooperative peer play for our 3 to 5-year-old learners.",
       specs: [
-        "Certified professional chef and kitchen staff adhering to public health standards",
-        "Nutritious hot mid-morning snacks & lunch menus",
-        "Clean, filtered drinking water stations throughout the campus",
-        "Special dietary accommodations for learners with health requirements",
+        "Multi-station climbing towers & curved slides",
+        "Soft sandpit & child-safe play zones",
+        "Constant teacher and attendant supervision during play intervals",
+        "Separate from upper primary playing fields for maximum safety",
       ],
       badgeColor: "bg-emerald-700 text-white",
     },
     {
-      title: "Sports Complex, Swimming Pool & Playgrounds",
+      title: "Expansive Sports Grounds & Athletics Field",
       category: "Physical Fitness & Recreation",
-      image: "/assets/images/resource/2.png",
+      image: "/milimani-photos/sports-field-wide.jpg",
       description:
-        "Our expansive outdoor sports complex features a regulation football pitch, basketball court, athletics sprint tracks, martial arts studio, and a supervised, temperature-filtered swimming pool with certified lifeguards on duty.",
+        "Our expansive outdoor sports grounds feature a full-size football pitch, athletics sprint lanes, ball games courts, and open fields for inter-house games, physical education, and outdoor scouting exercises.",
       specs: [
-        "Standard size football field & athletics running track",
-        "Supervised swimming pool with certified lifeguards & changing rooms",
-        "Child-safe kindergarten play park with padded rubber mats",
-        "Basketball & volleyball courts",
+        "Full-size grass football pitch & sprint tracks",
+        "Inter-house sports championship hosting facilities",
+        "Supervised ball drills, games, and physical education",
+        "Panoramic view of the school buildings and compound",
       ],
       badgeColor: "bg-purple-600 text-white",
+    },
+    {
+      title: "Secure Campus Main Gate & Reception Entrance",
+      category: "Campus Safety & Controlled Access",
+      image: "/milimani-photos/main-gate.jpg",
+      description:
+        "Milimani Kitengela Junior Academy prioritizes learner safety above all else. Our perimeter is secured with a modern gated entrance, 24/7 security personnel, visitor check-in protocols, and child-safe boundary fencing.",
+      specs: [
+        "Manned entrance gates with visitor verification procedures",
+        "Secure perimeter walls and child protection protocols",
+        "Dedicated pedestrian and vehicle drop-off access zones",
+        "Conveniently situated next to Milimani area, Kitengela",
+      ],
+      badgeColor: "bg-brand-red text-white",
+    },
+    {
+      title: "Assembly Quadrangle & Modern Classroom Complex",
+      category: "Academic Community & Daily Assemblies",
+      image: "/milimani-photos/assembly-quadrangle.jpg",
+      description:
+        "Our paved central assembly square serves as the heartbeat of the academy — where students gather for morning devotions, flag ceremonies, school announcements, and celebrations beneath our spacious three-story classroom block.",
+      specs: [
+        "Paved quadrangle with class line markings for morning assembly",
+        "Multi-story modern building with airy, natural-lit CBC classrooms",
+        "Landscaped green hedges and shaded tree perimeters",
+        "Certified Bully-Free Zone environment for all learners",
+      ],
+      badgeColor: "bg-indigo-700 text-white",
     },
   ];
 
@@ -141,6 +195,7 @@ export default function FacilitiesPage() {
                 src={fac.image}
                 alt={fac.title}
                 fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute top-4 left-4">

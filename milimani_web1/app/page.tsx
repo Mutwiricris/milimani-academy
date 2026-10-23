@@ -61,7 +61,7 @@ export default function HomePage() {
       description:
         "A gentle, play-based introduction to learning. Developing foundational motor skills, communication, independence, and social interaction.",
       href: "/academics/kindergarten",
-      image: "/assets/images/resource/Kindergarten.png",
+      image: "/milimani-photos/kindergarten-classroom-tables.jpg",
       highlights: ["No School Uniform Needed", "Motor & Social Development", "Interactive Play Area"],
     },
     {
@@ -72,7 +72,7 @@ export default function HomePage() {
       description:
         "Comprehensive CBC learning empowering learners with critical thinking, literacy, numeracy, science, creative arts, and moral values.",
       href: "/academics/primary",
-      image: "/assets/images/resource/primary.jpg",
+      image: "/milimani-photos/primary-classroom-books.jpg",
       highlights: ["Continuous CBC Assessment", "ICT & Computer Science", "Co-Curricular Clubs"],
     },
     {
@@ -83,7 +83,7 @@ export default function HomePage() {
       description:
         "Advanced CBC pathways in Science, STEM, Social Studies, Languages, and Creative Arts equipped with modern science & computer laboratories.",
       href: "/academics/junior-secondary",
-      image: "/assets/images/resource/1.png",
+      image: "/milimani-photos/jss-science-lab.jpg",
       highlights: ["STEM Science Labs", "Digital Computing Hub", "Career & Leadership Prep"],
     },
   ];
@@ -274,9 +274,10 @@ export default function HomePage() {
           <div className="lg:col-span-5 relative">
             <div className="relative w-full h-[360px] sm:h-[420px] rounded-3xl overflow-hidden border-4 border-white shadow-poster group">
               <Image
-                src="/assets/images/resource/primary.jpg"
-                alt="Milimani Kitengela Students"
+                src="/milimani-photos/campus-building-angle.jpg"
+                alt="Milimani Kitengela Junior Academy Main Classroom Block"
                 fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
@@ -319,8 +320,9 @@ export default function HomePage() {
               <div className="relative h-56 w-full overflow-hidden">
                 <Image
                   src={level.image}
-                  alt={level.title}
+                  alt={`Milimani Kitengela Junior Academy - ${level.title} in Kitengela, Kenya`}
                   fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-4 left-4">

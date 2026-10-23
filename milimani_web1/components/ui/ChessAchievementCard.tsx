@@ -11,9 +11,10 @@ export function ChessAchievementCard() {
         {/* Left Column: Image of Chess Student */}
         <div className="lg:col-span-5 relative h-72 rounded-2xl overflow-hidden border-4 border-white shadow-2xl">
           <Image
-            src="/assets/images/gallery/instagram-7.jpg"
-            alt="Milimani National Chess Competition Champion"
+            src="/milimani-photos/national-chess-champions.jpg"
+            alt="Milimani National Chess Competition Champions"
             fill
+            sizes="(max-width: 1024px) 100vw, 40vw"
             className="object-cover"
           />
           <div className="absolute top-3 left-3 bg-brand-yellow text-brand-charcoal text-xs font-black uppercase px-3 py-1 rounded-full shadow-md flex items-center gap-1">

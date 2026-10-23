@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, MessageSquare, Briefcase } from "lucide-react";
+import Image from "next/image";
+import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, MessageSquare, Briefcase, Compass } from "lucide-react";
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export default function ContactPage() {
@@ -94,6 +95,48 @@ export default function ContactPage() {
             <p className="text-xs text-gray-500">
               Open Mon - Fri: 8:00 AM - 4:00 PM
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Campus Visit Visual Section */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-white rounded-3xl border-2 border-gray-100 shadow-card p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="lg:col-span-6 relative h-64 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md">
+            <Image
+              src="/milimani-photos/main-gate.jpg"
+              alt="Milimani Kitengela Junior Academy Main Gate"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover"
+            />
+            <div className="absolute top-4 left-4">
+              <span className="bg-brand-red text-white text-xs font-black uppercase px-3 py-1 rounded-full shadow-md">
+                Main Campus Gate
+              </span>
+            </div>
+          </div>
+
+          <div className="lg:col-span-6 space-y-4">
+            <span className="bg-brand-yellow text-brand-charcoal text-xs font-black uppercase px-3.5 py-1 rounded-full">
+              Physical Visits Welcome
+            </span>
+            <h2 className="text-3xl font-black text-brand-charcoal">
+              Visit Our Kitengela Campus
+            </h2>
+            <p className="text-sm text-gray-600 leading-relaxed font-medium">
+              We warmly welcome prospective parents and guardians to visit Milimani Kitengela Junior Academy. Experience our modern tuition blocks, spacious green playfields, science lab, and meet our teachers. Guided school tours are conducted Monday through Friday from 8:30 AM to 3:30 PM.
+            </p>
+            <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-gray-700">
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-brand-green" />
+                <span>Secure On-Site Visitor Parking</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-brand-green" />
+                <span>Admissions Office Open Daily</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>

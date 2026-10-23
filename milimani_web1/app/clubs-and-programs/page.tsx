@@ -20,7 +20,32 @@ import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 export const metadata = {
   title: "Clubs & Co-Curricular Programs | Milimani Kitengela Junior Academy",
   description:
-    "Explore our vibrant student clubs: National Chess Club, Scouting, Journalism, STEM & Robotics, Performing Arts, Debate, and Environmental Conservation.",
+    "Explore student clubs at Milimani Kitengela Junior Academy: National Chess Club, Scouting, Journalism, STEM & Robotics, Performing Arts, Debate, and Environmental Conservation.",
+  keywords: [
+    "School clubs in Kitengela",
+    "Chess club Kitengela",
+    "STEM robotics school Kenya",
+    "Music and drama school Kitengela",
+    "Scouting movement Kitengela schools",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/clubs-and-programs",
+  },
+  openGraph: {
+    title: "Clubs & Co-Curricular Societies | Milimani Kitengela Junior Academy",
+    description:
+      "Vibrant student societies nurturing holistic talents beyond the classroom in Kitengela.",
+    url: "https://milimaniacademy.ac.ke/clubs-and-programs",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/digital-coding-lab.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy STEM and Robotics Club",
+      },
+    ],
+  },
 };
 
 export default function ClubsAndProgramsPage() {
@@ -29,7 +54,7 @@ export default function ClubsAndProgramsPage() {
       id: "chess",
       title: "National Chess Club",
       category: "Strategic Thinking & Mind Sports",
-      image: "/assets/images/school-life/clubs/chess.jpg",
+      image: "/milimani-photos/national-chess-champions.jpg",
       description:
         "The Milimani Chess Club is one of our flagship co-curricular activities. Learners are trained by certified chess coaches in tactical foresight, opening strategies, middle-game tactics, and endgame mastery. Our team proudly represents Milimani Academy at national chess championships across Kenya.",
       schedule: "Every Tuesday & Thursday (3:30 PM - 4:40 PM)",
@@ -45,7 +70,7 @@ export default function ClubsAndProgramsPage() {
       id: "scouting",
       title: "Scouting & Girl Guides Movement",
       category: "Character & Outdoor Leadership",
-      image: "/assets/images/school-life/clubs/scouting.jpg",
+      image: "/milimani-photos/sports-field-wide.jpg",
       description:
         "Instilling patriotism, self-reliance, leadership, outdoor survival, and community service. Scouts learn knot-tying, camping skills, first aid response, outdoor navigation, and participate in regional jamborees and national parade events.",
       schedule: "Every Wednesday (3:30 PM - 4:40 PM)",
@@ -61,7 +86,7 @@ export default function ClubsAndProgramsPage() {
       id: "journalism",
       title: "Journalism & Digital Media Club",
       category: "Communication & Public Speaking",
-      image: "/assets/images/school-life/clubs/journalism.jpg",
+      image: "/milimani-photos/kindergarten-multimedia-room.jpg",
       description:
         "Empowering young storytellers, aspiring journalists, news anchors, and writers. Members produce the termly school newsletter, record student podcasts, conduct interviews, write articles, and practice broadcast presentation skills.",
       schedule: "Every Friday (3:30 PM - 4:40 PM)",
@@ -77,7 +102,7 @@ export default function ClubsAndProgramsPage() {
       id: "stem",
       title: "STEM & Robotics Innovators",
       category: "Technology & Scientific Inquiry",
-      image: "/assets/images/school-life/clubs/stem.jpg",
+      image: "/milimani-photos/digital-coding-lab.jpg",
       description:
         "Designed for curious minds passionate about science, engineering, and digital creation. Students build simple robotic models, experiment with basic circuits, learn block-based coding (Scratch), and tackle real-world environmental science projects.",
       schedule: "Every Monday & Wednesday (3:30 PM - 4:40 PM)",
@@ -93,7 +118,7 @@ export default function ClubsAndProgramsPage() {
       id: "music",
       title: "Performing Arts: Music, Dance & Drama",
       category: "Creativity & Cultural Heritage",
-      image: "/assets/images/school-life/clubs/music.jpg",
+      image: "/milimani-photos/assembly-quadrangle.jpg",
       description:
         "Nurturing musical expression, traditional dance, instrument playing (keyboards, recorder, drums), and theatrical acting. Our music and drama troupe regularly performs at national Kenya Music Festivals and school celebrations.",
       schedule: "Every Tuesday & Friday (3:30 PM - 4:40 PM)",
@@ -109,7 +134,7 @@ export default function ClubsAndProgramsPage() {
       id: "debate",
       title: "Debate & Public Speaking Forum",
       category: "Logic & Parliamentary Debate",
-      image: "/assets/images/resource/2.png",
+      image: "/milimani-photos/school-library.jpg",
       description:
         "Developing sharp argument formulation, research skills, rebuttal techniques, and parliamentary debate etiquette. Learners discuss contemporary global issues, environmental sustainability, ethics, and youth leadership.",
       schedule: "Every Thursday (3:30 PM - 4:40 PM)",
@@ -125,7 +150,7 @@ export default function ClubsAndProgramsPage() {
       id: "environment",
       title: "Environmental Conservation & Agriculture Club",
       category: "Sustainability & Green Practices",
-      image: "/assets/images/resource/3.png",
+      image: "/milimani-photos/sports-field-ground.jpg",
       description:
         "Teaching ecological responsibility and sustainable farming practices under CBC guidelines. Students manage the school organic vegetable garden, tree-planting projects, waste recycling drives, and environmental awareness campaigns.",
       schedule: "Every Monday (3:30 PM - 4:40 PM)",
@@ -187,6 +212,7 @@ export default function ClubsAndProgramsPage() {
                 src={club.image}
                 alt={club.title}
                 fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute top-4 left-4">

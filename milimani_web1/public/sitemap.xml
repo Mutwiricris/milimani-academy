@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- 1. Homepage -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/campus-building-wide.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Modern Tuition Block and Campus Architecture</image:title>
+      <image:caption>Spacious multi-storey classroom blocks and tuition complex at Milimani Kitengela Junior Academy in Kitengela, Kajiado County, Kenya.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/main-gate.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Secure Main Campus Gate</image:title>
+      <image:caption>Gated, secure main campus entrance welcoming parents and learners to Milimani Kitengela Junior Academy.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/kindergarten-playground.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Early Childhood Play Park</image:title>
+      <image:caption>Dedicated kindergarten and reception class play park with slides, swings, and climbing frames in Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/transport-fleet-buses.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Safe School Bus Fleet</image:title>
+      <image:caption>Modern yellow school buses and vans providing safe learner transit across Kitengela and surrounding estates.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/national-chess-champions.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy National Chess Champions</image:title>
+      <image:caption>Learners from Milimani Academy competing and winning trophies at the Kenya National Chess Championship.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/jss-science-lab.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy STEM Science Laboratory</image:title>
+      <image:caption>Junior Secondary School (JSS) learners conducting biology, chemistry, and physics practicals in a modern laboratory.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 2. Photo Gallery (Prime for Google Images) -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/gallery</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/campus-building-angle.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Multi-Storey Tuition Complex</image:title>
+      <image:caption>Architectural angle of modern classroom blocks at Milimani Kitengela Junior Academy, Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/campus-panoramic.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Panoramic Campus Grounds</image:title>
+      <image:caption>Panoramic view of the green grounds, walkways, and academic facilities at Milimani Kitengela Junior Academy.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/assembly-quadrangle.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Assembly Quadrangle</image:title>
+      <image:caption>Paved central quadrangle for morning devotions, flag raising, and student assemblies.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/admin-wing.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Administration Wing</image:title>
+      <image:caption>Main school administration offices, reception, and staff room complex in Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/sports-field-wide.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Full-Size Football Pitch</image:title>
+      <image:caption>Spacious grass football pitch and athletic track for physical education and sports competitions.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/digital-coding-lab.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Digital Coding &amp; Computer Lab</image:title>
+      <image:caption>Primary and JSS learners programming in Scratch and exploring digital literacy in the computer hub.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/school-library.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Resource-Rich Library</image:title>
+      <image:caption>Well-stocked school library with CBC textbooks, African literature, and storybooks for learners.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/bully-free-zone.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Official Bully Free Zone</image:title>
+      <image:caption>Official school signage affirming zero-tolerance anti-bullying policy and student child safety.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/kindergarten-classroom-tables.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Kindergarten Activity Room</image:title>
+      <image:caption>Interactive round tables and play-based learning environment for reception class and PP1 pupils.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/kindergarten-classroom-boards.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy CBC Thematic Learning Boards</image:title>
+      <image:caption>Illustrated early childhood charts, phonics boards, and number recognition aids in kindergarten.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/kindergarten-multimedia-room.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Early Childhood Multimedia Room</image:title>
+      <image:caption>Smart display screens and audio-visual storytelling aids for kindergarten learners in Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/primary-classroom-books.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy CBC Primary Classroom Desks</image:title>
+      <image:caption>Spacious, natural-lit primary classrooms equipped with CBC curriculum learning books.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 3. Kindergarten & Reception Class -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/academics/kindergarten</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/kindergarten-playground.jpg</image:loc>
+      <image:title>Best Kindergarten in Kitengela - Safe Play Park &amp; Outdoor Adventure</image:title>
+      <image:caption>Nurturing play park for 3-year-olds and kindergarten learners at Milimani Kitengela Junior Academy.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/kindergarten-classroom-tables.jpg</image:loc>
+      <image:title>Reception Class Early Childhood Development in Kitengela</image:title>
+      <image:caption>Play-based foundational education for children from 3 years at Milimani Academy Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 4. Primary School -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/academics/primary</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/primary-classroom-books.jpg</image:loc>
+      <image:title>Top CBC Primary School in Kitengela - Grade 1 to 6</image:title>
+      <image:caption>Comprehensive Competency-Based Curriculum education in a well-equipped Kitengela primary academy.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/school-library.jpg</image:loc>
+      <image:title>Milimani Academy Primary School Library and Reading Program</image:title>
+      <image:caption>Extensive reading resources cultivating literacy and creative expression in Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 5. Junior Secondary School (JSS) -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/academics/junior-secondary</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/jss-science-lab.jpg</image:loc>
+      <image:title>Best JSS Junior Secondary School in Kitengela - STEM Science Lab</image:title>
+      <image:caption>Junior Secondary School Grade 7-9 science laboratories and practical STEM learning at Milimani Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/digital-coding-lab.jpg</image:loc>
+      <image:title>Junior Secondary Computer Science Hub in Kitengela</image:title>
+      <image:caption>State-of-the-art computing facilities for JSS digital curriculum and coding practicals.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 6. Facilities -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/facilities</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/transport-fleet-buses.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Safe Transport Buses and Vans</image:title>
+      <image:caption>Safe, reliable door-to-door school transport covering Kitengela, Athi River, and surrounding neighborhoods.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/sports-field-wide.jpg</image:loc>
+      <image:title>Milimani Kitengela Junior Academy Sports Pitch and Athletics</image:title>
+      <image:caption>Extensive outdoor sports fields supporting physical development, soccer, and athletics.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/main-gate.jpg</image:loc>
+      <image:title>Secure 24/7 Monitored School Campus in Kitengela</image:title>
+      <image:caption>Perimeter security, manned security gates, and safe drop-off bays for pupils.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 7. Sports & Athletics -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/sports</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/national-chess-champions.jpg</image:loc>
+      <image:title>National Chess Champions from Milimani Kitengela Junior Academy</image:title>
+      <image:caption>Strategic chess training and national championship participation at Alliance High School.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/sports-field-campus.jpg</image:loc>
+      <image:title>School Athletics and Football Grounds in Kitengela</image:title>
+      <image:caption>Spacious grass playfields against the backdrop of modern tuition blocks in Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 8. Clubs and Programs -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/clubs-and-programs</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/digital-coding-lab.jpg</image:loc>
+      <image:title>Milimani STEM &amp; Robotics Club in Kitengela</image:title>
+      <image:caption>Empowering students with hands-on coding, robotics, and scientific invention.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 9. Admissions -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/admissions</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/main-gate.jpg</image:loc>
+      <image:title>Admission in Progress 2026 - Milimani Kitengela Junior Academy</image:title>
+      <image:caption>Enroll now for Reception Class, Kindergarten, Primary, and Junior Secondary JSS in Kitengela.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 10. Why Choose Us -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/choose</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- 11. About Us -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/about</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- 12. Mental Wellbeing & Pastoral Care -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/mental-wellbeing</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://milimaniacademy.ac.ke/milimani-photos/bully-free-zone.jpg</image:loc>
+      <image:title>Bully-Free School Zone in Kitengela</image:title>
+      <image:caption>Safe, supportive, and emotionally secure learning environment for every child.</image:caption>
+      <image:geo_location>Kitengela, Kajiado County, Kenya</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- 13. Life at Milimani -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/life-at-milimani</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 14. Teaching Staff & Leadership -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/team</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 15. FAQ -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/faq</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 16. Contact Us -->
+  <url>
+    <loc>https://milimaniacademy.ac.ke/contact</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+</urlset>

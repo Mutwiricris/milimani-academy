@@ -15,9 +15,34 @@ import {
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Sports Spectacular & Athletics | Milimani Kitengela Junior Academy",
+  title: "Sports & National Chess Championships | Milimani Kitengela Junior Academy",
   description:
-    "Explore sports, athletics, national chess championships, football, swimming, and martial arts at Milimani Kitengela Junior Academy.",
+    "Milimani Kitengela Junior Academy sports excellence: National Chess Champions, full-size football pitch, athletics track, swimming, and martial arts in Kitengela.",
+  keywords: [
+    "School sports in Kitengela",
+    "National chess championships school Kenya",
+    "Alliance High School chess tournament",
+    "Kitengela school football pitch",
+    "School athletics Kitengela",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/sports",
+  },
+  openGraph: {
+    title: "Sports Spectacular & National Chess | Milimani Kitengela Junior Academy",
+    description:
+      "Trophy-winning national chess champions and vibrant outdoor athletic programs in Kitengela.",
+    url: "https://milimaniacademy.ac.ke/sports",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/national-chess-champions.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy National Chess Champions with Trophies",
+      },
+    ],
+  },
 };
 
 export default function SportsPage() {
@@ -26,7 +51,7 @@ export default function SportsPage() {
       id: "chess",
       title: "National Chess Championships",
       category: "Strategic Mind Sports",
-      image: "/assets/images/gallery/instagram-7.jpg",
+      image: "/milimani-photos/national-chess-champions.jpg",
       description:
         "Milimani Kitengela Junior Academy is a powerhouse in school chess tournaments across Kenya. Guided by expert instructors, our learners compete at county and national levels—including the prestigous championships hosted at Alliance High School—building mental endurance, strategic foresight, and academic discipline.",
       benefits: [
@@ -41,7 +66,7 @@ export default function SportsPage() {
       id: "football",
       title: "Football & Inter-House League",
       category: "Teamwork & Athletic Agility",
-      image: "/assets/images/school-life/sports/football.jpg",
+      image: "/milimani-photos/sports-field-wide.jpg",
       description:
         "Our football program combines physical agility drills, ball control mastery, tactical positioning, and sportsmanship. Pupils participate in weekly inter-house league matches and friendly fixtures against guest primary schools in Kitengela.",
       benefits: [
@@ -71,7 +96,7 @@ export default function SportsPage() {
       id: "athletics",
       title: "Track & Field Athletics",
       category: "Speed, Endurance & Field Events",
-      image: "/assets/images/school-life/sports/athletics.jpg",
+      image: "/milimani-photos/sports-field-campus.jpg",
       description:
         "Fostering athletic speed and field event mastery. Students train in 100m sprints, 200m, 400m, 800m relay races, long jump, high jump, shot put, and javelin events in preparation for annual inter-school athletics meets.",
       benefits: [
@@ -147,6 +172,7 @@ export default function SportsPage() {
                 src={sport.image}
                 alt={sport.title}
                 fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute top-4 left-4">

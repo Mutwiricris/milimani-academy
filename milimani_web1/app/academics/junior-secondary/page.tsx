@@ -5,9 +5,35 @@ import { GraduationCap, CheckCircle2, Laptop, FlaskConical, Award, Sparkles, Boo
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Junior Secondary School (JSS Grade 7 - 9) | Milimani Kitengela Junior Academy",
+  title: "Junior Secondary School (JSS Grade 7 - 9) | Top STEM School Kitengela",
   description:
-    "Explore Junior Secondary School (JSS Grade 7, 8, 9) CBC pathways at Milimani Kitengela Junior Academy.",
+    "Leading Junior Secondary School (JSS Grade 7-9) in Kitengela, Kajiado County. Fully equipped STEM science laboratories, computer coding hub, pre-technical studies, continuous CBC SBA assessment, and career mentorship.",
+  keywords: [
+    "Junior Secondary School Kitengela",
+    "JSS Grade 7 8 9 Kitengela",
+    "Best JSS school in Kajiado County",
+    "JSS science lab Kitengela",
+    "Junior secondary admission Kitengela",
+    "STEM junior academy Kenya",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/academics/junior-secondary",
+  },
+  openGraph: {
+    title: "Junior Secondary School (JSS) | Milimani Kitengela Junior Academy",
+    description:
+      "Advanced CBC STEM pathways in Physics, Chemistry, Biology, Mathematics, and Computer Science in Kitengela. Modern labs & experienced faculty.",
+    url: "https://milimaniacademy.ac.ke/academics/junior-secondary",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/jss-science-lab.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Modern JSS Science and Chemistry Laboratory",
+      },
+    ],
+  },
 };
 
 export default function JuniorSecondaryPage() {
@@ -15,7 +41,7 @@ export default function JuniorSecondaryPage() {
     {
       title: "STEM Science & Laboratory Practicals",
       category: "Physics, Chemistry & Biology",
-      image: "/assets/images/academics/jss/science-lab.png",
+      image: "/milimani-photos/jss-science-lab.jpg",
       description:
         "Our JSS learners execute hands-on experiments in dedicated, fully equipped science laboratories. They explore physics principles, chemical reactions, microscopic biology, and environmental science with safety guidance from specialized instructors.",
       features: [
@@ -29,7 +55,7 @@ export default function JuniorSecondaryPage() {
     {
       title: "Pre-Technical & Agricultural Science",
       category: "Practical Life & Vocational Skills",
-      image: "/assets/images/academics/jss/stem.png",
+      image: "/milimani-photos/sports-field-wide.jpg",
       description:
         "Preparing learners with real-world technical and agricultural capabilities. Topics include technical drawing, basic woodworking logic, modern irrigation methods, crop management, home science, and nutrition.",
       features: [
@@ -43,7 +69,7 @@ export default function JuniorSecondaryPage() {
     {
       title: "Advanced ICT & Computer Science",
       category: "Programming & Digital Literacy",
-      image: "/assets/images/resource/2.png",
+      image: "/milimani-photos/digital-coding-lab.jpg",
       description:
         "JSS students transition from basic computer use to Scratch/Python coding logic, graphic design, spreadsheet analysis, digital presentation, and internet research ethics in our computer lab.",
       features: [
@@ -57,7 +83,7 @@ export default function JuniorSecondaryPage() {
     {
       title: "Languages, Humanities & Leadership",
       category: "Social Studies & Communication",
-      image: "/assets/images/resource/3.png",
+      image: "/milimani-photos/assembly-quadrangle.jpg",
       description:
         "Fostering articulate communication in English and Kiswahili alongside critical inquiry in History, Geography, Religious Education, and Civic Responsibility. Preparing learners for Senior High School pathways.",
       features: [
@@ -101,6 +127,7 @@ export default function JuniorSecondaryPage() {
                 src={p.image}
                 alt={p.title}
                 fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover"
               />
               <div className="absolute top-4 left-4">

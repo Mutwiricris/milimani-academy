@@ -15,9 +15,34 @@ import {
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Mental Wellbeing & Pastoral Care | Milimani Kitengela Junior Academy",
+  title: "Mental Wellbeing, Counseling & Pastoral Care | Milimani Kitengela Junior Academy",
   description:
-    "Learn about mental wellbeing, guidance & counseling, character education, and emotional support systems at Milimani Kitengela Junior Academy.",
+    "Student mental health, professional guidance & counseling, character education, and strict zero-tolerance anti-bullying policy at Milimani Kitengela Junior Academy.",
+  keywords: [
+    "Child mental health schools Kenya",
+    "Guidance and counseling schools Kitengela",
+    "Anti-bullying school Kenya",
+    "Pastoral care junior academy Kitengela",
+    "Safe schools in Kitengela",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/mental-wellbeing",
+  },
+  openGraph: {
+    title: "Mental Wellbeing & Pastoral Care | Milimani Kitengela Junior Academy",
+    description:
+      "A nurturing safe haven where every child feels emotionally secure, valued, and morally grounded in Kitengela.",
+    url: "https://milimaniacademy.ac.ke/mental-wellbeing",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/bully-free-zone.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Official Bully Free Safe Haven Zone",
+      },
+    ],
+  },
 };
 
 export default function MentalWellbeingPage() {
@@ -25,7 +50,7 @@ export default function MentalWellbeingPage() {
     {
       title: "Professional Guidance & Counseling Services",
       category: "Emotional Support & Mentorship",
-      image: "/assets/images/school-life/wellbeing/counseling.jpg",
+      image: "/milimani-photos/admin-wing.jpg",
       description:
         "Navigating childhood and adolescence requires gentle, expert support. Milimani Academy employs dedicated, trained guidance counselors who offer confidential one-on-one sessions, small group workshops, and peer conflict resolution. Whether addressing academic anxiety, social adjustment, or personal challenges, our counselors provide a safe space for every child.",
       services: [
@@ -39,7 +64,7 @@ export default function MentalWellbeingPage() {
     {
       title: "Pastoral Care & Character Building",
       category: "Values & Moral Foundation",
-      image: "/assets/images/school-life/wellbeing/pastoral.jpg",
+      image: "/milimani-photos/assembly-quadrangle.jpg",
       description:
         "Character development is central to our school philosophy. Through weekly pastoral sessions, religious education (CRE/IRE), and moral values assemblies, we instill integrity, respect, empathy, responsibility, and spiritual grounding. Our teachers act as caring mentors who model positive behavior in and out of the classroom.",
       services: [
@@ -53,7 +78,7 @@ export default function MentalWellbeingPage() {
     {
       title: "Anti-Bullying & Safe Haven Environment",
       category: "Child Protection & Safety",
-      image: "/assets/images/resource/1.png",
+      image: "/milimani-photos/bully-free-zone.jpg",
       description:
         "Every learner deserves to feel secure and valued at school. Milimani maintains a strict zero-tolerance policy against bullying, physical violence, verbal harassment, or exclusion. We foster an inclusive culture where kindness, empathy, and friendship are actively celebrated and rewarded.",
       services: [
@@ -67,7 +92,7 @@ export default function MentalWellbeingPage() {
     {
       title: "Mindfulness & Emotional Intelligence Programs",
       category: "Self-Awareness & Wellness",
-      image: "/assets/images/resource/2.png",
+      image: "/milimani-photos/kindergarten-study-desk.jpg",
       description:
         "Incorporating emotional intelligence (EQ) exercises into the daily timetable. Learners practice mindfulness techniques, deep breathing exercises, self-reflection journaling, and positive self-affirmation routines to manage exam stress and enhance focus.",
       services: [
@@ -81,7 +106,7 @@ export default function MentalWellbeingPage() {
     {
       title: "Parent-Teacher Wellness Partnerships",
       category: "Family Support & Collaboration",
-      image: "/assets/images/resource/3.png",
+      image: "/milimani-photos/campus-entrance-courtyard.jpg",
       description:
         "Child wellbeing is a shared responsibility between school and home. We hold regular parent-teacher conferences, mental health seminars, and open-door consultation hours to help parents understand child psychology, positive discipline, and academic encouragement.",
       services: [
@@ -141,6 +166,7 @@ export default function MentalWellbeingPage() {
                 src={pillar.image}
                 alt={pillar.title}
                 fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute top-4 left-4">

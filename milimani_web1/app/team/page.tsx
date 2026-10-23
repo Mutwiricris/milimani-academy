@@ -5,9 +5,34 @@ import { Users, GraduationCap, Award, CheckCircle2, Sparkles } from "lucide-reac
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Our Teaching Staff & Leadership | Milimani Kitengela Junior Academy",
+  title: "Our Teaching Staff & Leadership | Qualified TSC Educators Kitengela",
   description:
-    "Meet our qualified TSC educators, school leadership team, early childhood specialists, and subject instructors at Milimani Kitengela Junior Academy.",
+    "Meet the qualified, passionate, and TSC-certified teachers shaping future leaders at Milimani Kitengela Junior Academy: Senior leadership, Early Years specialists, Primary subject instructors, and JSS STEM faculty.",
+  keywords: [
+    "Teachers at Milimani Academy",
+    "TSC certified teachers Kitengela",
+    "Best primary school teachers Kitengela",
+    "JSS science faculty Kajiado",
+    "Early childhood teachers Kitengela",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/team",
+  },
+  openGraph: {
+    title: "Teaching Staff & School Leadership | Milimani Kitengela Junior Academy",
+    description:
+      "Meet our qualified TSC educators and administrators in Kitengela, Kajiado County.",
+    url: "https://milimaniacademy.ac.ke/team",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/admin-wing.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy Administration and Faculty Wing",
+      },
+    ],
+  },
 };
 
 export default function TeamPage() {
@@ -16,21 +41,25 @@ export default function TeamPage() {
       title: "School Leadership & Management",
       desc: "Experienced educational administrators guiding academic strategy, CBC compliance, staff mentoring, and school growth.",
       count: "Senior Administrative Team",
+      image: "/milimani-photos/admin-wing.jpg",
     },
     {
       title: "Early Years & Kindergarten Specialists",
       desc: "Nurturing early childhood educators trained in play-based learning, phonics, motor skills, and gentle reception class care.",
       count: "10+ Early Childhood Educators",
+      image: "/milimani-photos/kindergarten-classroom-tables.jpg",
     },
     {
       title: "Primary School Subject Teachers",
       desc: "TSC-certified primary teachers specializing in Mathematics, English, Kiswahili, Science & Technology, Agriculture, and Social Studies.",
       count: "15+ Primary Subject Teachers",
+      image: "/milimani-photos/primary-classroom-books.jpg",
     },
     {
       title: "Junior Secondary (JSS) STEM Faculty",
       desc: "Specialized instructors in Physics, Chemistry, Biology, Mathematics, Computer Science, and Pre-Technical Studies.",
       count: "8+ JSS Faculty Members",
+      image: "/milimani-photos/jss-science-lab.jpg",
     },
   ];
 
@@ -57,16 +86,28 @@ export default function TeamPage() {
           {staffCategories.map((cat) => (
             <div
               key={cat.title}
-              className="bg-white p-8 rounded-3xl border-2 border-gray-100 shadow-card hover:shadow-poster transition-all space-y-4"
+              className="bg-white rounded-3xl border-2 border-gray-100 shadow-card hover:shadow-poster transition-all overflow-hidden flex flex-col group"
             >
-              <div className="flex items-center justify-between">
-                <span className="bg-brand-red/10 text-brand-red text-xs font-black uppercase px-3 py-1 rounded-full">
-                  {cat.count}
-                </span>
-                <Users className="w-6 h-6 text-brand-red" />
+              <div className="relative h-56 sm:h-64 w-full bg-gray-100 overflow-hidden">
+                <Image
+                  src={cat.image}
+                  alt={cat.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute top-4 right-4">
+                  <span className="bg-brand-yellow text-brand-charcoal text-xs font-black uppercase px-3 py-1 rounded-full shadow-md">
+                    {cat.count}
+                  </span>
+                </div>
               </div>
-              <h3 className="text-2xl font-black text-brand-charcoal">{cat.title}</h3>
-              <p className="text-sm text-gray-600 leading-relaxed font-medium">{cat.desc}</p>
+              <div className="p-6 sm:p-8 space-y-3 flex-1 flex flex-col justify-between">
+                <div>
+                  <h3 className="text-2xl font-black text-brand-charcoal mb-2">{cat.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed font-medium">{cat.desc}</p>
+                </div>
+              </div>
             </div>
           ))}
         </div>

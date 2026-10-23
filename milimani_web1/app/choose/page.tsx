@@ -5,9 +5,34 @@ import { CheckCircle2, ShieldCheck, Trophy, Users, Laptop, HeartHandshake, Bus, 
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Why Choose Milimani | Key School Advantages & Excellence",
+  title: "Why Choose Milimani | Best School in Kitengela & Key Advantages",
   description:
-    "Discover the top reasons parents choose Milimani Kitengela Junior Academy: 100% CBC compliance, affordable fees, top chess achievements, and safe transport.",
+    "Discover the top reasons parents choose Milimani Kitengela Junior Academy: 100% CBC compliance, affordable fees, national chess champions, STEM laboratories, dedicated school bus fleet, and official bully-free campus.",
+  keywords: [
+    "Why choose Milimani Academy",
+    "Best school in Kitengela",
+    "Kitengela school comparison",
+    "Top private junior school Kajiado",
+    "Affordable private school Kitengela",
+  ],
+  alternates: {
+    canonical: "https://milimaniacademy.ac.ke/choose",
+  },
+  openGraph: {
+    title: "Why Choose Milimani Kitengela Junior Academy",
+    description:
+      "Proven academic excellence, child-centred care, STEM labs, and safe student transport in Kitengela.",
+    url: "https://milimaniacademy.ac.ke/choose",
+    type: "website",
+    images: [
+      {
+        url: "/milimani-photos/campus-building-wide.jpg",
+        width: 1920,
+        height: 1080,
+        alt: "Milimani Kitengela Junior Academy - Top School in Kitengela",
+      },
+    ],
+  },
 };
 
 export default function ChoosePage() {
@@ -91,6 +116,113 @@ export default function ChoosePage() {
               </div>
             );
           })}
+        </div>
+      </section>
+
+      {/* Visual Evidence Showcase */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div className="text-center max-w-2xl mx-auto space-y-2">
+          <span className="bg-brand-yellow text-brand-charcoal text-xs font-black uppercase px-4 py-1 rounded-full">
+            Real Campus Life
+          </span>
+          <h2 className="text-3xl font-black text-brand-charcoal">
+            See the Milimani Experience in Action
+          </h2>
+          <p className="text-gray-600 text-sm">
+            Everything we promise is visible on our campus every day — from our modern science lab to our anti-bullying commitments and dedicated school buses.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/bully-free-zone.jpg"
+              alt="Official Bully Free Zone Sign at Milimani"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <span className="bg-brand-red text-white text-[10px] font-black uppercase px-2 py-0.5 rounded-full w-max mb-1">Safety First</span>
+              <p className="font-bold text-sm">Official Bully-Free School Zone</p>
+              <p className="text-xs text-brand-yellow">Zero tolerance against intimidation & exclusion</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/transport-fleet-buses.jpg"
+              alt="Safe Transport Buses"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <span className="bg-brand-green text-white text-[10px] font-black uppercase px-2 py-0.5 rounded-full w-max mb-1">Reliable Logistics</span>
+              <p className="font-bold text-sm">Dedicated Kitengela Bus Fleet</p>
+              <p className="text-xs text-brand-yellow">Doorstep pick-up & drop-off coverage</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/national-chess-champions.jpg"
+              alt="National Chess Trophies & Tournaments"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <span className="bg-brand-blue text-white text-[10px] font-black uppercase px-2 py-0.5 rounded-full w-max mb-1">Championship Pedigree</span>
+              <p className="font-bold text-sm">National Chess Champions</p>
+              <p className="text-xs text-brand-yellow">Excellence in Alliance High School tournaments</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/jss-science-lab.jpg"
+              alt="JSS Laboratory Practicals"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <span className="bg-brand-purple text-white text-[10px] font-black uppercase px-2 py-0.5 rounded-full w-max mb-1">STEM Excellence</span>
+              <p className="font-bold text-sm">State-of-the-Art Science Lab</p>
+              <p className="text-xs text-brand-yellow">Hands-on physics, chemistry & biology</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/kindergarten-playground.jpg"
+              alt="Kindergarten Play Park"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <span className="bg-brand-yellow text-brand-charcoal text-[10px] font-black uppercase px-2 py-0.5 rounded-full w-max mb-1">Early Childhood</span>
+              <p className="font-bold text-sm">Child-Centred Playground</p>
+              <p className="text-xs text-brand-yellow">Safe, colorful slides and gross motor skill play</p>
+            </div>
+          </div>
+
+          <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
+            <Image
+              src="/milimani-photos/campus-building-wide.jpg"
+              alt="Multi-Story Classroom Block"
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4 text-white">
+              <span className="bg-brand-red text-white text-[10px] font-black uppercase px-2 py-0.5 rounded-full w-max mb-1">Modern Campus</span>
+              <p className="font-bold text-sm">Spacious Modern Classrooms</p>
+              <p className="text-xs text-brand-yellow">Conducive, airy learning environments</p>
+            </div>
+          </div>
         </div>
       </section>
 
