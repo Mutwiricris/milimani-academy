@@ -193,7 +193,7 @@ export default function FacilitiesPage() {
             <div className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md group">
               <Image
                 src={fac.image}
-                alt={fac.title}
+                alt={`Milimani Kitengela Junior Academy Campus Facility - ${fac.title} in Kitengela, Kenya`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"

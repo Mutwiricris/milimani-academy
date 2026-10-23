@@ -53,7 +53,7 @@ export function PosterAdmissionCard() {
           <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-brand-yellow/30 p-3 border-4 border-brand-red/30 shadow-xl overflow-hidden group">
             <Image
               src="/milimani-photos/main-gate.jpg"
-              alt="Milimani Kitengela Junior Academy Main Campus Gate"
+              alt="Milimani Kitengela Junior Academy Main Campus Gate & 2026 Admissions in Kitengela"
               fill
               sizes="(max-width: 640px) 256px, 320px"
               className="object-cover rounded-full group-hover:scale-105 transition-transform duration-500"

@@ -67,7 +67,7 @@ export function Footer() {
             <div className="flex items-center gap-3">
               <Image
                 src="/assets/images/logo3.png"
-                alt="Milimani Academy Logo"
+                alt="Milimani Kitengela Junior Academy Official Logo"
                 width={44}
                 height={44}
                 className="object-contain"

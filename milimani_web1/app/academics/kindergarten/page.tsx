@@ -121,7 +121,7 @@ export default function KindergartenPage() {
                 <div className="relative h-48 w-full rounded-2xl overflow-hidden border border-gray-100">
                   <Image
                     src={pillar.image}
-                    alt={pillar.title}
+                    alt={`Milimani Kitengela Junior Academy Kindergarten - ${pillar.title} in Kitengela`}
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover"

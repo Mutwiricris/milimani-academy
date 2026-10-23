@@ -169,7 +169,7 @@ export function HeroCarousel() {
           ) : (
             <Image
               src={currentSlide.src}
-              alt="Milimani Kitengela Junior Academy"
+              alt={`Milimani Kitengela Junior Academy - ${currentSlide.badge || currentSlide.subtitle} in Kitengela, Kenya`}
               fill
               sizes="100vw"
               className="object-cover object-center"

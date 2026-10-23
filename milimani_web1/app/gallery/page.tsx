@@ -255,7 +255,7 @@ export default function GalleryPage() {
             >
               <Image
                 src={img.src}
-                alt={img.title}
+                alt={`Milimani Kitengela Junior Academy - ${img.title} in Kitengela, Kenya`}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover group-hover:scale-108 transition-transform duration-500"
@@ -291,7 +291,7 @@ export default function GalleryPage() {
             <div className="relative h-[55vh] sm:h-[70vh] w-full bg-black">
               <Image
                 src={selectedImage.src}
-                alt={selectedImage.title}
+                alt={`Milimani Kitengela Junior Academy Campus Photo - ${selectedImage.title} in Kitengela, Kenya`}
                 fill
                 sizes="(max-width: 1280px) 100vw, 1200px"
                 className="object-contain"

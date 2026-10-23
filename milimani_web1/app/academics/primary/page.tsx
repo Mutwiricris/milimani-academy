@@ -97,7 +97,7 @@ export default function PrimaryPage() {
             <div className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md">
               <Image
                 src={area.image}
-                alt={area.title}
+                alt={`Milimani Kitengela Junior Academy Primary - ${area.title} CBC Learning in Kitengela`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover"

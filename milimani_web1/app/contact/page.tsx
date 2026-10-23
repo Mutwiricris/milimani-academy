@@ -105,7 +105,7 @@ export default function ContactPage() {
           <div className="lg:col-span-6 relative h-64 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md">
             <Image
               src="/milimani-photos/main-gate.jpg"
-              alt="Milimani Kitengela Junior Academy Main Gate"
+              alt="Milimani Kitengela Junior Academy Main Campus Gate & Visitor Entrance in Kitengela, Kajiado County, Kenya"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"

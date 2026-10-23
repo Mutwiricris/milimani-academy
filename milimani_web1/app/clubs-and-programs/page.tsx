@@ -210,7 +210,7 @@ export default function ClubsAndProgramsPage() {
             <div className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md group">
               <Image
                 src={club.image}
-                alt={club.title}
+                alt={`Milimani Kitengela Junior Academy Co-Curricular Club - ${club.title} in Kitengela`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"

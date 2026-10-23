@@ -12,7 +12,7 @@ export function ChessAchievementCard() {
         <div className="lg:col-span-5 relative h-72 rounded-2xl overflow-hidden border-4 border-white shadow-2xl">
           <Image
             src="/milimani-photos/national-chess-champions.jpg"
-            alt="Milimani National Chess Competition Champions"
+            alt="Milimani Kitengela Junior Academy National Chess Champions with Medals and Trophies in Kitengela"
             fill
             sizes="(max-width: 1024px) 100vw, 40vw"
             className="object-cover"

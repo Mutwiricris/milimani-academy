@@ -86,7 +86,7 @@ export default function DigitalLearningPage() {
                 <div className="relative h-48 w-full rounded-2xl overflow-hidden border border-gray-100">
                   <Image
                     src={f.image}
-                    alt={f.title}
+                    alt={`Milimani Kitengela Junior Academy Digital Tech Hub - ${f.title} in Kitengela`}
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover"

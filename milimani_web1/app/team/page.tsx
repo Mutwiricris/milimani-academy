@@ -91,7 +91,7 @@ export default function TeamPage() {
               <div className="relative h-56 sm:h-64 w-full bg-gray-100 overflow-hidden">
                 <Image
                   src={cat.image}
-                  alt={cat.title}
+                  alt={`Milimani Kitengela Junior Academy Qualified Faculty & Staff - ${cat.title} in Kitengela`}
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"

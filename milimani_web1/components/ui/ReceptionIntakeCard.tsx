@@ -38,7 +38,7 @@ export function ReceptionIntakeCard() {
         <div className="relative h-52 rounded-2xl overflow-hidden border-4 border-white shadow-lg group">
           <Image
             src="/milimani-photos/kindergarten-playground.jpg"
-            alt="Reception & Kindergarten Play Park"
+            alt="Milimani Kitengela Junior Academy Reception and Kindergarten Adventure Play Park in Kitengela"
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -47,7 +47,7 @@ export function ReceptionIntakeCard() {
         <div className="relative h-52 rounded-2xl overflow-hidden border-4 border-white shadow-lg group">
           <Image
             src="/milimani-photos/kindergarten-classroom-tables.jpg"
-            alt="Play-based Early Childhood Classroom"
+            alt="Milimani Kitengela Junior Academy Play-Based Early Childhood Development Classrooms in Kitengela"
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -56,7 +56,7 @@ export function ReceptionIntakeCard() {
         <div className="relative h-52 rounded-2xl overflow-hidden border-4 border-white shadow-lg group">
           <Image
             src="/milimani-photos/kindergarten-multimedia-room.jpg"
-            alt="Interactive Early Learning Multimedia Room"
+            alt="Milimani Kitengela Junior Academy Interactive Early Learning Multimedia Room in Kitengela"
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-500"

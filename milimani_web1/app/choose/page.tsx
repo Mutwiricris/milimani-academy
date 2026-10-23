@@ -137,7 +137,7 @@ export default function ChoosePage() {
           <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
             <Image
               src="/milimani-photos/bully-free-zone.jpg"
-              alt="Official Bully Free Zone Sign at Milimani"
+              alt="Milimani Kitengela Junior Academy Official Bully-Free Safe Haven School Zone in Kitengela"
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -152,7 +152,7 @@ export default function ChoosePage() {
           <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
             <Image
               src="/milimani-photos/transport-fleet-buses.jpg"
-              alt="Safe Transport Buses"
+              alt="Milimani Kitengela Junior Academy Safe Yellow School Bus Fleet Serving Kitengela and Environs"
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -167,7 +167,7 @@ export default function ChoosePage() {
           <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
             <Image
               src="/milimani-photos/national-chess-champions.jpg"
-              alt="National Chess Trophies & Tournaments"
+              alt="Milimani Kitengela Junior Academy National Chess Champions with Trophies and Medals in Kitengela"
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -182,7 +182,7 @@ export default function ChoosePage() {
           <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
             <Image
               src="/milimani-photos/jss-science-lab.jpg"
-              alt="JSS Laboratory Practicals"
+              alt="Milimani Kitengela Junior Academy State-of-the-Art JSS Science Laboratory in Kitengela"
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -197,7 +197,7 @@ export default function ChoosePage() {
           <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
             <Image
               src="/milimani-photos/kindergarten-playground.jpg"
-              alt="Kindergarten Play Park"
+              alt="Milimani Kitengela Junior Academy Early Childhood Development Kindergarten Play Park in Kitengela"
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -212,7 +212,7 @@ export default function ChoosePage() {
           <div className="relative h-64 rounded-3xl overflow-hidden border-4 border-white shadow-card group">
             <Image
               src="/milimani-photos/campus-building-wide.jpg"
-              alt="Multi-Story Classroom Block"
+              alt="Milimani Kitengela Junior Academy Multi-Story Modern Tuition Complex in Kitengela, Kajiado County"
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className="object-cover group-hover:scale-105 transition-transform duration-500"
