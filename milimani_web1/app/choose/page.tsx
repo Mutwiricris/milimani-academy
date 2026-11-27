@@ -5,12 +5,16 @@ import { CheckCircle2, ShieldCheck, Trophy, Users, Laptop, HeartHandshake, Bus, 
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 export const metadata = {
-  title: "Why Choose Milimani | Best School in Kitengela & Key Advantages",
+  title: "Best Schools in Kitengela | Why Parents Choose Milimani Junior Academy",
   description:
-    "Discover the top reasons parents choose Milimani Kitengela Junior Academy: 100% CBC compliance, affordable fees, national chess champions, STEM laboratories, dedicated school bus fleet, and official bully-free campus.",
+    "Comparing schools in Kitengela? Discover why Milimani Kitengela Junior Academy ranks among the best schools in Kitengela: 100% CBC compliance, affordable fees, national chess champions, STEM laboratories, safe bus fleet, and bully-free campus.",
   keywords: [
+    "schools in kitengela",
+    "best schools in kitengela",
+    "top schools in kitengela",
+    "private schools in kitengela",
+    "list of schools in kitengela",
     "Why choose Milimani Academy",
-    "Best school in Kitengela",
     "Kitengela school comparison",
     "Top private junior school Kajiado",
     "Affordable private school Kitengela",
@@ -19,7 +23,7 @@ export const metadata = {
     canonical: "https://milimaniacademy.sc.ke/choose/",
   },
   openGraph: {
-    title: "Why Choose Milimani Kitengela Junior Academy",
+    title: "Best Schools in Kitengela | Why Choose Milimani Kitengela Junior Academy",
     description:
       "Proven academic excellence, child-centred care, STEM labs, and safe student transport in Kitengela.",
     url: "https://milimaniacademy.sc.ke/choose/",

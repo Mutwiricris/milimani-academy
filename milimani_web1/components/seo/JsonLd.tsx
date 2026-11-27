@@ -170,7 +170,10 @@ export function JsonLd() {
     "@id": "https://milimaniacademy.sc.ke/#school",
     name: "Milimani Kitengela Junior Academy",
     alternateName: [
+      "Schools in Kitengela",
+      "Best Schools in Kitengela",
       "Milimani Academy Kitengela",
+      "Milimani School Kitengela",
       "Milimani Junior Academy",
       "Milimani Academy",
       "Milimani Kitengela Junior Secondary School",
@@ -182,8 +185,10 @@ export function JsonLd() {
       "@type": "ImageObject",
       contentUrl: url,
     })),
+    keywords:
+      "schools in kitengela, best schools in kitengela, top schools in kitengela, private schools in kitengela, primary schools in kitengela, junior secondary schools in kitengela, CBC schools in kitengela, affordable schools in kitengela",
     description:
-      "Milimani Kitengela Junior Academy is a leading private school in Kitengela, Kajiado County, Kenya. Offering holistic Competency-Based Curriculum (CBC) across Reception Class (3 years+), Kindergarten (PP1 & PP2), Primary (Grade 1-6), and Junior Secondary School (Grade 7-9 JSS) with newly built modern tuition blocks, STEM labs, and dedicated transport fleet.",
+      "Milimani Kitengela Junior Academy is ranked among the best schools in Kitengela, Kajiado County, Kenya. Offering holistic Competency-Based Curriculum (CBC) across Reception Class (3 years+), Kindergarten (PP1 & PP2), Primary (Grade 1-6), and Junior Secondary School (Grade 7-9 JSS) with newly built modern tuition blocks, STEM labs, and dedicated transport fleet.",
     telephone: "+254112792933",
     email: "milimanijuniorkitengela@gmail.com",
     priceRange: "$$",

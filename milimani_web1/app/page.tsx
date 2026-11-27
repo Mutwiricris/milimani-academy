@@ -221,15 +221,15 @@ export default function HomePage() {
           <div className="lg:col-span-7 space-y-5">
             <div className="inline-flex items-center gap-2 bg-brand-red/10 border border-brand-red/20 px-4 py-1.5 rounded-full text-xs font-black text-brand-red">
               <Sparkles className="w-4 h-4 text-brand-yellow fill-brand-yellow" />
-              <span>Welcome to Milimani Kitengela Junior Academy</span>
+              <span>Top-Rated Private School in Kitengela</span>
             </div>
 
             <h2 className="text-3xl sm:text-5xl font-black text-brand-charcoal leading-tight">
-              Nurturing Mind, Body & Character in Kitengela
+              One of the Best Schools in Kitengela for Holistic CBC Education
             </h2>
 
             <p className="text-gray-700 text-base leading-relaxed font-medium">
-              Milimani Kitengela Junior Academy is a premier private educational institution dedicated to providing qualitative, child-centred Competency-Based Curriculum (CBC) education.
+              Searching for the top private schools in Kitengela? Milimani Kitengela Junior Academy is a premier private educational institution dedicated to providing qualitative, child-centred Competency-Based Curriculum (CBC) from Reception Class (3 yrs+) to Junior Secondary School (Grade 7-9 JSS).
             </p>
 
             <p className="text-gray-600 text-sm leading-relaxed font-medium">
@@ -296,6 +296,82 @@ export default function HomePage() {
       {/* 3. POSTER ADMISSION BANNER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <PosterAdmissionCard />
+      </section>
+
+      {/* 3B. SCHOOLS IN KITENGELA SEO AUTHORITY SHOWCASE */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-br from-slate-900 via-slate-800 to-brand-charcoal text-white rounded-3xl p-8 sm:p-12 border-2 border-slate-700 shadow-poster space-y-8">
+          <div className="max-w-3xl space-y-3">
+            <span className="bg-brand-yellow text-brand-charcoal text-xs font-black uppercase px-4 py-1.5 rounded-full inline-flex items-center gap-1.5 shadow-sm">
+              <Sparkles className="w-3.5 h-3.5 text-brand-red" />
+              Kitengela School Guide
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
+              Looking for the Best Schools in Kitengela?
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base leading-relaxed font-medium">
+              When choosing among private schools in Kitengela, parents look for a modern learning environment, strong CBC foundation, verified child safety, and reliable bus transport. Here is how Milimani Kitengela Junior Academy leads:
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-yellow transition-all space-y-3">
+              <div className="w-10 h-10 rounded-full bg-brand-green/20 flex items-center justify-center text-brand-yellow font-black">
+                1
+              </div>
+              <h3 className="font-extrabold text-lg text-white">Reception &amp; Kindergarten</h3>
+              <p className="text-xs text-slate-300 leading-relaxed">
+                Play-based early learning for children from age 3 with zero uniform pressure, sensory motor discovery, and a dedicated adventure play park.
+              </p>
+            </div>
+
+            <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-yellow transition-all space-y-3">
+              <div className="w-10 h-10 rounded-full bg-brand-red/20 flex items-center justify-center text-brand-yellow font-black">
+                2
+              </div>
+              <h3 className="font-extrabold text-lg text-white">CBC Primary School</h3>
+              <p className="text-xs text-slate-300 leading-relaxed">
+                Grade 1 to 6 CBC curriculum with continuous formative assessments, digital computer lessons, creative arts, and national chess mastery.
+              </p>
+            </div>
+
+            <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-yellow transition-all space-y-3">
+              <div className="w-10 h-10 rounded-full bg-brand-blue/20 flex items-center justify-center text-brand-yellow font-black">
+                3
+              </div>
+              <h3 className="font-extrabold text-lg text-white">Junior Secondary (JSS)</h3>
+              <p className="text-xs text-slate-300 leading-relaxed">
+                Fully equipped integrated science practical laboratories (Physics, Chemistry, Biology) and computer lab in newly built multi-storey tuition wings.
+              </p>
+            </div>
+
+            <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-brand-yellow transition-all space-y-3">
+              <div className="w-10 h-10 rounded-full bg-brand-yellow/20 flex items-center justify-center text-brand-yellow font-black">
+                4
+              </div>
+              <h3 className="font-extrabold text-lg text-white">School Bus Transport</h3>
+              <p className="text-xs text-slate-300 leading-relaxed">
+                Supervised yellow bus fleet servicing Kitengela town, Milimani, Acacia, Yukos, EPZ, Noonkopir, and Chuna estates with door-to-door safety.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-white/10">
+            <div className="flex items-center gap-2 text-xs font-bold text-slate-300">
+              <MapPin className="w-4 h-4 text-brand-yellow" />
+              <span>Next to Milimani Area, off Namanga Road, Kitengela</span>
+            </div>
+            <div className="flex items-center gap-3">
+              <Link
+                href="/choose"
+                className="inline-flex items-center gap-1.5 text-xs font-black uppercase text-brand-yellow hover:text-white transition-colors"
+              >
+                <span>Read Full School Comparison</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* 4. ACADEMIC DIVISIONS SECTION */}
