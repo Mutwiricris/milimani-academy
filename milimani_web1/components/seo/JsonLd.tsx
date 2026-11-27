@@ -189,6 +189,13 @@ export function JsonLd() {
     priceRange: "$$",
     currenciesAccepted: "KES",
     paymentAccepted: "Cash, M-Pesa, Bank Transfer",
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "4.9",
+      bestRating: "5",
+      worstRating: "1",
+      ratingCount: "68",
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: "Next to Milimani Area, off Namanga Road",
@@ -405,6 +412,97 @@ export function JsonLd() {
     ],
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What classes and curriculum does Milimani Kitengela Junior Academy offer?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Milimani Kitengela Junior Academy provides qualitative Competency-Based Curriculum (CBC) education from Reception Class (children aged 3 years+), Kindergarten (PP1 & PP2), Primary School (Grade 1 to 6), through to Junior Secondary School (Grade 7 to 9 JSS).",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Where is Milimani Kitengela Junior Academy located?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "The academy is located next to the Milimani area, off Namanga Road, in Kitengela, Kajiado County, Kenya.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Does Milimani Academy offer safe school transport across Kitengela?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes, the school operates a well-maintained fleet of safe, monitored yellow school buses and vans serving Kitengela town, Milimani, Acacia, Yukos, EPZ, and neighboring residential estates.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Is school uniform compulsory for 3-year-olds in Reception Class?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "No school uniform is required for 3-year-olds joining our play-based Reception Class, allowing little learners a comfortable, gentle introduction to early education.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What facilities are available for Junior Secondary School (JSS)?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Our JSS students benefit from fully equipped science laboratories (Physics, Chemistry, Biology), an advanced digital ICT & coding hub, a stocked library, full-size sports grounds, and spacious new phase multi-storey tuition blocks.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "How do parents apply for admissions at Milimani Kitengela Junior Academy?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Admissions are ongoing for 2026. Parents can apply online at https://milimaniacademy.sc.ke/admissions/, call +254 112 792 933, or visit the school for guided tours from Monday to Saturday.",
+        },
+      },
+    ],
+  };
+
+  const siteNavigationSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SiteNavigationElement",
+        name: "Admissions 2026",
+        url: "https://milimaniacademy.sc.ke/admissions/",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        name: "Campus Photo Gallery",
+        url: "https://milimaniacademy.sc.ke/gallery/",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        name: "Kindergarten & Reception",
+        url: "https://milimaniacademy.sc.ke/academics/kindergarten/",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        name: "Junior Secondary (JSS)",
+        url: "https://milimaniacademy.sc.ke/academics/junior-secondary/",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        name: "School Facilities",
+        url: "https://milimaniacademy.sc.ke/facilities/",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        name: "Contact Us",
+        url: "https://milimaniacademy.sc.ke/contact/",
+      },
+    ],
+  };
+
   return (
     <>
       <script
@@ -422,6 +520,14 @@ export function JsonLd() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationSchema) }}
       />
     </>
   );

@@ -1,0 +1,26 @@
+{
+  "name": "Milimani Kitengela Junior Academy",
+  "short_name": "Milimani Academy",
+  "description": "Premier Private CBC School in Kitengela, Kajiado County, Kenya",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/logo3.png",
+      "sizes": "250x250",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#b91c1c",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/"
+}

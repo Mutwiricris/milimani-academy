@@ -138,6 +138,18 @@ export const metadata: Metadata = {
       "Nurturing future leaders in Kitengela, Kajiado County. Quality CBC Kindergarten, Primary, and Junior Secondary School (JSS). Admission in Progress for 2026.",
     images: ["/milimani-photos/campus-building-wide.jpg"],
   },
+  icons: {
+    icon: [
+      { url: "/assets/images/logo3.png", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.png", type: "image/png", sizes: "32x32" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+  },
+  manifest: "/site.webmanifest",
   other: {
     "geo.region": "KE-28",
     "geo.placename": "Kitengela, Kajiado County, Kenya",
@@ -155,6 +167,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${lexend.variable} ${inter.variable}`}>
       <head>
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+        <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/logo3.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+        <link rel="manifest" href="/site.webmanifest" />
         <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
         <JsonLd />
       </head>
