@@ -17,13 +17,13 @@ export const metadata = {
     "STEM junior academy Kenya",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/academics/junior-secondary",
+    canonical: "https://milimaniacademy.sc.ke/academics/junior-secondary/",
   },
   openGraph: {
     title: "Junior Secondary School (JSS) | Milimani Kitengela Junior Academy",
     description:
       "Advanced CBC STEM pathways in Physics, Chemistry, Biology, Mathematics, and Computer Science in Kitengela. Modern labs & experienced faculty.",
-    url: "https://milimaniacademy.ac.ke/academics/junior-secondary",
+    url: "https://milimaniacademy.sc.ke/academics/junior-secondary/",
     type: "website",
     images: [
       {
@@ -122,10 +122,13 @@ export default function JuniorSecondaryPage() {
               idx % 2 === 1 ? "lg:flex-row-reverse" : ""
             }`}
           >
-            <div className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md">
+            <figure itemScope itemType="https://schema.org/ImageObject" className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md m-0">
+              <meta itemProp="contentUrl" content={`https://milimaniacademy.sc.ke${p.image}`} />
+              <meta itemProp="name" content={`Milimani Kitengela Junior Secondary School - ${p.title}`} />
               <Image
                 src={p.image}
-                alt={`Milimani Kitengela Junior Academy Junior Secondary School (JSS) - ${p.title} in Kitengela`}
+                alt={`Milimani Kitengela Junior Academy Junior Secondary School (JSS) - ${p.title} in Kitengela, Kenya`}
+                title={`Milimani Kitengela Junior Academy JSS - ${p.title}`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover"
@@ -135,7 +138,7 @@ export default function JuniorSecondaryPage() {
                   {p.category}
                 </span>
               </div>
-            </div>
+            </figure>
 
             <div className="lg:col-span-7 space-y-4">
               <h2 className="text-2xl sm:text-3xl font-black text-brand-charcoal">

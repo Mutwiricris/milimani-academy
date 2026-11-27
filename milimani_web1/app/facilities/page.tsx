@@ -27,13 +27,13 @@ export const metadata = {
     "Safe private school campus Kajiado",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/facilities",
+    canonical: "https://milimaniacademy.sc.ke/facilities/",
   },
   openGraph: {
-    title: "Campus Facilities | Milimani Kitengela Junior Academy",
+    title: "Campus Facilities & New Phase Tuition Complex | Milimani Kitengela Junior Academy",
     description:
-      "Modern tuition complex, STEM science labs, digital computing hub, school bus fleet, and extensive sports grounds in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/facilities",
+      "Modern new phase tuition complex, STEM science labs, digital computing hub, school bus fleet, and extensive sports grounds in Kitengela.",
+    url: "https://milimaniacademy.sc.ke/facilities/",
     type: "website",
     images: [
       {
@@ -48,6 +48,20 @@ export const metadata = {
 
 export default function FacilitiesPage() {
   const facilityList = [
+    {
+      title: "New Phase Multi-Storey Tuition Complex",
+      category: "Modern Campus Architecture",
+      image: "/milimani-photos/campus-building-wide.jpg",
+      description:
+        "Our newly completed tuition complex is a landmark in Kitengela education. Designed with wide multi-storey corridors, spacious naturally ventilated classrooms, modern administrative suites, and specialized learning wings that holistically support CBC Primary and Junior Secondary School (JSS) learners.",
+      specs: [
+        "Spacious multi-storey tuition blocks with natural lighting and cross-ventilation",
+        "Dedicated subject wings and classrooms for Junior Secondary (JSS) pathways",
+        "Modern hygienic student washrooms and clean drinking water points",
+        "Paved scenic walkways connecting primary, kindergarten, and secondary wings",
+      ],
+      badgeColor: "bg-brand-red text-white",
+    },
     {
       title: "Computer Laboratory & Digital ICT Hub",
       category: "Digital Learning & STEM",
@@ -190,10 +204,18 @@ export default function FacilitiesPage() {
             }`}
           >
             {/* Image Column */}
-            <div className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md group">
+            <figure
+              itemScope
+              itemType="https://schema.org/ImageObject"
+              className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md group m-0"
+            >
+              <meta itemProp="contentUrl" content={`https://milimaniacademy.sc.ke${fac.image}`} />
+              <meta itemProp="name" content={`Milimani Kitengela Junior Academy - ${fac.title}`} />
+              <meta itemProp="description" content={fac.description} />
               <Image
                 src={fac.image}
-                alt={`Milimani Kitengela Junior Academy Campus Facility - ${fac.title} in Kitengela, Kenya`}
+                alt={`Milimani Kitengela Junior Academy new campus - ${fac.title} in Kitengela, Kenya`}
+                title={`Milimani Kitengela Junior Academy - ${fac.title}`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -203,7 +225,7 @@ export default function FacilitiesPage() {
                   {fac.category}
                 </span>
               </div>
-            </div>
+            </figure>
 
             {/* Content Column */}
             <div className="lg:col-span-7 space-y-4">

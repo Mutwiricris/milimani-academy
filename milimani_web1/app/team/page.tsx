@@ -16,13 +16,13 @@ export const metadata = {
     "Early childhood teachers Kitengela",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/team",
+    canonical: "https://milimaniacademy.sc.ke/team/",
   },
   openGraph: {
     title: "Teaching Staff & School Leadership | Milimani Kitengela Junior Academy",
     description:
       "Meet our qualified TSC educators and administrators in Kitengela, Kajiado County.",
-    url: "https://milimaniacademy.ac.ke/team",
+    url: "https://milimaniacademy.sc.ke/team/",
     type: "website",
     images: [
       {

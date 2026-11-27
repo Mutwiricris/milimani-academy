@@ -16,13 +16,13 @@ export const metadata = {
     "Digital literacy CBC Kenya",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/digital-learning",
+    canonical: "https://milimaniacademy.sc.ke/digital-learning/",
   },
   openGraph: {
     title: "Digital Learning & Computer Hub | Milimani Kitengela Junior Academy",
     description:
       "Modern ICT lab, Scratch coding, and 21st-century digital literacy skills in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/digital-learning",
+    url: "https://milimaniacademy.sc.ke/digital-learning/",
     type: "website",
     images: [
       {

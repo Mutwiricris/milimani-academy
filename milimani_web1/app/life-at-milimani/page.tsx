@@ -28,13 +28,13 @@ export const metadata = {
     "Life at Milimani Junior Academy",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/life-at-milimani",
+    canonical: "https://milimaniacademy.sc.ke/life-at-milimani/",
   },
   openGraph: {
     title: "Life at Milimani | Student Experience & Community Culture",
     description:
       "Where academic rigor meets friendship, leadership, cultural celebration, and character development in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/life-at-milimani",
+    url: "https://milimaniacademy.sc.ke/life-at-milimani/",
     type: "website",
     images: [
       {

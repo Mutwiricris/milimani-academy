@@ -25,6 +25,7 @@ interface SlideData {
   subtitle: string;
   ctaText: string;
   ctaLink: string;
+  imageAlt?: string;
 }
 
 const slides: SlideData[] = [
@@ -39,6 +40,7 @@ const slides: SlideData[] = [
     subtitle: "A Glimpse into Our Dynamic Campus, CBC Classrooms & Nurturing Environment",
     ctaText: "EXPLORE CAMPUS",
     ctaLink: "/facilities",
+    imageAlt: "Milimani Kitengela Junior Academy campus video tour and modern school facilities",
   },
   {
     id: 2,
@@ -51,6 +53,7 @@ const slides: SlideData[] = [
     subtitle: "Nurturing Future Leaders Through Holistic, Child-Centred CBC Education",
     ctaText: "LEARN MORE",
     ctaLink: "/about",
+    imageAlt: "Milimani Kitengela Junior Academy new phase modern tuition complex and multi-storey campus architecture in Kitengela, Kenya",
   },
   {
     id: 3,
@@ -63,6 +66,7 @@ const slides: SlideData[] = [
     subtitle: "No School Uniform Needed for 3-Year-Olds. Admission In Progress for 2026",
     ctaText: "ENROLL NOW",
     ctaLink: "/admissions",
+    imageAlt: "Milimani Kitengela Junior Academy early childhood adventure play park and slides in Kitengela, Kenya",
   },
   {
     id: 4,
@@ -75,6 +79,7 @@ const slides: SlideData[] = [
     subtitle: "Dedicated Bus Fleet Covering Kitengela and Surrounding Residential Routes",
     ctaText: "OUR FACILITIES",
     ctaLink: "/facilities",
+    imageAlt: "Milimani Kitengela Junior Academy safe yellow school bus fleet servicing Kitengela and surrounding estates",
   },
 ];
 
@@ -169,7 +174,8 @@ export function HeroCarousel() {
           ) : (
             <Image
               src={currentSlide.src}
-              alt={`Milimani Kitengela Junior Academy - ${currentSlide.badge || currentSlide.subtitle} in Kitengela, Kenya`}
+              alt={currentSlide.imageAlt || `Milimani Kitengela Junior Academy - ${currentSlide.badge || currentSlide.subtitle} in Kitengela, Kenya`}
+              title={currentSlide.imageAlt || "Milimani Kitengela Junior Academy Campus"}
               fill
               sizes="100vw"
               className="object-cover object-center"

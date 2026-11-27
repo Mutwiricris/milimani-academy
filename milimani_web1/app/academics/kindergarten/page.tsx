@@ -28,13 +28,13 @@ export const metadata = {
     "Play-based learning school Kitengela",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/academics/kindergarten",
+    canonical: "https://milimaniacademy.sc.ke/academics/kindergarten/",
   },
   openGraph: {
     title: "Kindergarten & Reception Class | Milimani Kitengela Junior Academy",
     description:
       "A gentle start to learning for children from 3 years old in Kitengela. Safe play park, dedicated early childhood educators, and affordable fees.",
-    url: "https://milimaniacademy.ac.ke/academics/kindergarten",
+    url: "https://milimaniacademy.sc.ke/academics/kindergarten/",
     type: "website",
     images: [
       {
@@ -118,15 +118,18 @@ export default function KindergartenPage() {
               className="bg-white rounded-3xl border-2 border-gray-100 shadow-card hover:shadow-poster transition-all p-6 sm:p-8 space-y-4 flex flex-col justify-between"
             >
               <div className="space-y-3">
-                <div className="relative h-48 w-full rounded-2xl overflow-hidden border border-gray-100">
+                <figure itemScope itemType="https://schema.org/ImageObject" className="relative h-48 w-full rounded-2xl overflow-hidden border border-gray-100 m-0">
+                  <meta itemProp="contentUrl" content={`https://milimaniacademy.sc.ke${pillar.image}`} />
+                  <meta itemProp="name" content={`Milimani Kitengela Junior Academy - ${pillar.title}`} />
                   <Image
                     src={pillar.image}
-                    alt={`Milimani Kitengela Junior Academy Kindergarten - ${pillar.title} in Kitengela`}
+                    alt={`Milimani Kitengela Junior Academy Kindergarten - ${pillar.title} in Kitengela, Kenya`}
+                    title={`Milimani Kitengela Junior Academy Kindergarten - ${pillar.title}`}
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover"
                   />
-                </div>
+                </figure>
 
                 <h3 className="text-xl font-extrabold text-brand-charcoal">
                   {pillar.title}

@@ -275,7 +275,8 @@ export default function HomePage() {
             <div className="relative w-full h-[360px] sm:h-[420px] rounded-3xl overflow-hidden border-4 border-white shadow-poster group">
               <Image
                 src="/milimani-photos/campus-building-angle.jpg"
-                alt="Milimani Kitengela Junior Academy Main Classroom Block"
+                alt="Milimani Kitengela Junior Academy new phase modern tuition block and campus architecture in Kitengela, Kenya"
+                title="Milimani Kitengela Junior Academy New Phase Tuition Block"
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-700"

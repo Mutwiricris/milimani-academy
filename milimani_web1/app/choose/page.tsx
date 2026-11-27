@@ -16,13 +16,13 @@ export const metadata = {
     "Affordable private school Kitengela",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/choose",
+    canonical: "https://milimaniacademy.sc.ke/choose/",
   },
   openGraph: {
     title: "Why Choose Milimani Kitengela Junior Academy",
     description:
       "Proven academic excellence, child-centred care, STEM labs, and safe student transport in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/choose",
+    url: "https://milimaniacademy.sc.ke/choose/",
     type: "website",
     images: [
       {

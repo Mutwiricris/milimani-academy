@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     "Affordable private school fees Kitengela",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/admissions",
+    canonical: "https://milimaniacademy.sc.ke/admissions/",
   },
   openGraph: {
     title: "Admissions 2026 | Milimani Kitengela Junior Academy",
     description:
       "Admission in Progress: Reception Class (3 yrs+), Kindergarten, Primary (Grade 1-6), and JSS (Grade 7-9). Apply online today.",
-    url: "https://milimaniacademy.ac.ke/admissions",
+    url: "https://milimaniacademy.sc.ke/admissions/",
     type: "website",
     images: [
       {

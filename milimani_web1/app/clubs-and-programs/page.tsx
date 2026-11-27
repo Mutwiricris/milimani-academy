@@ -29,13 +29,13 @@ export const metadata = {
     "Scouting movement Kitengela schools",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/clubs-and-programs",
+    canonical: "https://milimaniacademy.sc.ke/clubs-and-programs/",
   },
   openGraph: {
     title: "Clubs & Co-Curricular Societies | Milimani Kitengela Junior Academy",
     description:
       "Vibrant student societies nurturing holistic talents beyond the classroom in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/clubs-and-programs",
+    url: "https://milimaniacademy.sc.ke/clubs-and-programs/",
     type: "website",
     images: [
       {

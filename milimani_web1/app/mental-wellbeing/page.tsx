@@ -26,13 +26,13 @@ export const metadata = {
     "Safe schools in Kitengela",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/mental-wellbeing",
+    canonical: "https://milimaniacademy.sc.ke/mental-wellbeing/",
   },
   openGraph: {
     title: "Mental Wellbeing & Pastoral Care | Milimani Kitengela Junior Academy",
     description:
       "A nurturing safe haven where every child feels emotionally secure, valued, and morally grounded in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/mental-wellbeing",
+    url: "https://milimaniacademy.sc.ke/mental-wellbeing/",
     type: "website",
     images: [
       {

@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     "Milimani Academy email",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/contact",
+    canonical: "https://milimaniacademy.sc.ke/contact/",
   },
   openGraph: {
     title: "Contact Milimani Kitengela Junior Academy",
     description:
       "Get in touch or visit our campus located next to Milimani area, Kitengela. Open for school tours Monday to Friday.",
-    url: "https://milimaniacademy.ac.ke/contact",
+    url: "https://milimaniacademy.sc.ke/contact/",
     type: "website",
     images: [
       {

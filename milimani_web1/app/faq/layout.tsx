@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     "Kitengela CBC curriculum FAQ",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/faq",
+    canonical: "https://milimaniacademy.sc.ke/faq/",
   },
   openGraph: {
     title: "Frequently Asked Questions | Milimani Kitengela Junior Academy",
     description:
       "All your questions answered regarding admissions, curriculum, transport, and facilities in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/faq",
+    url: "https://milimaniacademy.sc.ke/faq/",
     type: "website",
     images: [
       {

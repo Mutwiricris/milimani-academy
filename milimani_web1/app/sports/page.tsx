@@ -26,13 +26,13 @@ export const metadata = {
     "School athletics Kitengela",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/sports",
+    canonical: "https://milimaniacademy.sc.ke/sports/",
   },
   openGraph: {
     title: "Sports Spectacular & National Chess | Milimani Kitengela Junior Academy",
     description:
       "Trophy-winning national chess champions and vibrant outdoor athletic programs in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/sports",
+    url: "https://milimaniacademy.sc.ke/sports/",
     type: "website",
     images: [
       {

@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { Camera, Sparkles, X, ChevronLeft, ChevronRight, Eye } from "lucide-react";
+import { Camera, Sparkles, X, ChevronLeft, ChevronRight, Eye, ExternalLink } from "lucide-react";
 import { PosterAdmissionCard } from "@/components/ui/PosterAdmissionCard";
 
 interface GalleryItem {
@@ -213,14 +213,15 @@ export default function GalleryPage() {
       {/* Header */}
       <section className="bg-gradient-red text-white py-14 px-4 text-center relative overflow-hidden">
         <div className="max-w-4xl mx-auto space-y-3 relative z-10">
-          <span className="bg-brand-yellow text-brand-charcoal text-xs font-black uppercase px-4 py-1.5 rounded-full">
-            Real Campus Experience
+          <span className="bg-brand-yellow text-brand-charcoal text-xs font-black uppercase px-4 py-1.5 rounded-full inline-flex items-center gap-1.5 shadow-sm">
+            <Sparkles className="w-3.5 h-3.5 text-brand-red" />
+            New Phase Campus Tour &amp; Facilities
           </span>
           <h1 className="text-4xl sm:text-6xl font-black uppercase tracking-tight">
             Milimani Photo Gallery
           </h1>
           <p className="text-white/90 text-base sm:text-lg max-w-2xl mx-auto font-medium">
-            Explore authentic photographs of our modern campus, play parks, CBC classrooms, science labs, bus fleet, and sports grounds in Kitengela.
+            Explore authentic, high-definition photographs of our newly completed multi-storey tuition complex, STEM science labs, adventure play parks, digital coding hub, bus fleet, and athletic fields in Kitengela.
           </p>
         </div>
       </section>
@@ -248,19 +249,28 @@ export default function GalleryPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6">
           {filteredItems.map((img, i) => (
-            <div
+            <figure
               key={img.src + i}
+              itemScope
+              itemType="https://schema.org/ImageObject"
               onClick={() => setSelectedImage(img)}
-              className="group relative h-72 sm:h-80 rounded-3xl overflow-hidden border-4 border-white shadow-card hover:shadow-poster transition-all duration-300 cursor-pointer bg-gray-100"
+              className="group relative h-72 sm:h-80 rounded-3xl overflow-hidden border-4 border-white shadow-card hover:shadow-poster transition-all duration-300 cursor-pointer bg-gray-100 m-0"
             >
+              <meta itemProp="contentUrl" content={`https://milimaniacademy.sc.ke${img.src}`} />
+              <meta itemProp="thumbnailUrl" content={`https://milimaniacademy.sc.ke${img.src}`} />
+              <meta itemProp="name" content={`Milimani Kitengela Junior Academy - ${img.title}`} />
+              <meta itemProp="description" content={`Authentic campus photograph of Milimani Kitengela Junior Academy: ${img.title} located in Kitengela, Kajiado County, Kenya.`} />
+              <meta itemProp="license" content="https://milimaniacademy.sc.ke/contact/" />
+              <meta itemProp="acquireLicensePage" content="https://milimaniacademy.sc.ke/contact/" />
               <Image
                 src={img.src}
-                alt={`Milimani Kitengela Junior Academy - ${img.title} in Kitengela, Kenya`}
+                alt={`Milimani Kitengela Junior Academy new phase modern campus - ${img.title} in Kitengela, Kenya`}
+                title={`Milimani Kitengela Junior Academy - ${img.title}`}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover group-hover:scale-108 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent opacity-85 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-5 text-white">
+              <figcaption className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent opacity-85 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-5 text-white">
                 <div className="flex items-center justify-between gap-2 mb-1.5">
                   <span className="bg-brand-yellow text-brand-charcoal text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full">
                     {img.categoryLabel}
@@ -269,11 +279,11 @@ export default function GalleryPage() {
                     <Eye className="w-3.5 h-3.5 text-white" />
                   </div>
                 </div>
-                <h3 className="font-extrabold text-sm sm:text-base leading-snug drop-shadow-sm">
+                <h3 itemProp="caption" className="font-extrabold text-sm sm:text-base leading-snug drop-shadow-sm">
                   {img.title}
                 </h3>
-              </div>
-            </div>
+              </figcaption>
+            </figure>
           ))}
         </div>
       </section>
@@ -343,12 +353,23 @@ export default function GalleryPage() {
                   {selectedImage.title}
                 </h3>
               </div>
-              <button
-                onClick={() => setSelectedImage(null)}
-                className="bg-brand-red hover:bg-brand-red/90 text-white text-xs font-black uppercase px-5 py-2.5 rounded-full transition-all cursor-pointer"
-              >
-                Close Preview
-              </button>
+              <div className="flex items-center gap-2">
+                <a
+                  href={selectedImage.src}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white text-xs font-black uppercase px-4 py-2.5 rounded-full transition-all border border-white/20 cursor-pointer"
+                >
+                  <ExternalLink className="w-3.5 h-3.5" />
+                  <span>View Original Image</span>
+                </a>
+                <button
+                  onClick={() => setSelectedImage(null)}
+                  className="bg-brand-red hover:bg-brand-red/90 text-white text-xs font-black uppercase px-5 py-2.5 rounded-full transition-all cursor-pointer"
+                >
+                  Close Preview
+                </button>
+              </div>
             </div>
           </div>
         </div>

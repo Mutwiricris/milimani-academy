@@ -16,13 +16,13 @@ export const metadata = {
     "School leadership Kitengela",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/about",
+    canonical: "https://milimaniacademy.sc.ke/about/",
   },
   openGraph: {
     title: "About Milimani Kitengela Junior Academy",
     description:
       "Nurturing mind, body, and character through qualitative CBC education in Kitengela, Kenya.",
-    url: "https://milimaniacademy.ac.ke/about",
+    url: "https://milimaniacademy.sc.ke/about/",
     type: "website",
     images: [
       {

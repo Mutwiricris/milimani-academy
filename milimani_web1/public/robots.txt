@@ -1,5 +1,5 @@
 # Robots.txt for Milimani Kitengela Junior Academy
-# Website: https://milimaniacademy.ac.ke
+# Website: https://milimaniacademy.sc.ke
 
 User-agent: *
 Allow: /
@@ -26,5 +26,6 @@ Allow: /milimani-photos/
 Allow: /assets/
 Allow: /hero-carousel/
 
-# Sitemap Location
-Sitemap: https://milimaniacademy.ac.ke/sitemap.xml
+# Host & Sitemap Location
+Host: https://milimaniacademy.sc.ke
+Sitemap: https://milimaniacademy.sc.ke/sitemap.xml

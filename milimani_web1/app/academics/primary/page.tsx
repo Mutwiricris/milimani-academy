@@ -16,13 +16,13 @@ export const metadata = {
     "Milimani Academy primary school",
   ],
   alternates: {
-    canonical: "https://milimaniacademy.ac.ke/academics/primary",
+    canonical: "https://milimaniacademy.sc.ke/academics/primary/",
   },
   openGraph: {
     title: "Primary School (Grade 1 - 6) | Milimani Kitengela Junior Academy",
     description:
       "Comprehensive CBC primary learning empowering learners with critical thinking, literacy, science, digital skills, and moral character in Kitengela.",
-    url: "https://milimaniacademy.ac.ke/academics/primary",
+    url: "https://milimaniacademy.sc.ke/academics/primary/",
     type: "website",
     images: [
       {
@@ -94,10 +94,13 @@ export default function PrimaryPage() {
               idx % 2 === 1 ? "lg:flex-row-reverse" : ""
             }`}
           >
-            <div className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md">
+            <figure itemScope itemType="https://schema.org/ImageObject" className="lg:col-span-5 relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden border-4 border-gray-50 shadow-md m-0">
+              <meta itemProp="contentUrl" content={`https://milimaniacademy.sc.ke${area.image}`} />
+              <meta itemProp="name" content={`Milimani Kitengela Junior Academy - ${area.title}`} />
               <Image
                 src={area.image}
-                alt={`Milimani Kitengela Junior Academy Primary - ${area.title} CBC Learning in Kitengela`}
+                alt={`Milimani Kitengela Junior Academy Primary - ${area.title} CBC Learning in Kitengela, Kenya`}
+                title={`Milimani Kitengela Junior Academy Primary - ${area.title}`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover"
@@ -107,7 +110,7 @@ export default function PrimaryPage() {
                   {area.title}
                 </span>
               </div>
-            </div>
+            </figure>
 
             <div className="lg:col-span-7 space-y-4">
               <h2 className="text-2xl sm:text-3xl font-black text-brand-charcoal">
