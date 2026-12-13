@@ -90,11 +90,20 @@ export default function ContactPage() {
               Campus Location
             </h3>
             <p className="text-sm font-bold text-gray-800">
-              Next to Milimani area, Kitengela
+              Milimani Area, off Namanga Road, Kitengela, Kajiado County
             </p>
             <p className="text-xs text-gray-500">
-              Open Mon - Fri: 8:00 AM - 4:00 PM
+              Open Mon – Fri: 8:00 AM – 4:00 PM · Sat: 8:00 AM – 12:30 PM
             </p>
+            <a
+              href="https://maps.google.com/?q=Milimani+Kitengela+Junior+Academy,Kitengela,Kenya"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs font-black text-brand-green hover:underline pt-1"
+            >
+              <Compass className="w-3.5 h-3.5" />
+              <span>Open Directions in Google Maps</span>
+            </a>
           </div>
         </div>
       </section>
@@ -134,9 +143,55 @@ export default function ContactPage() {
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-brand-green" />
-                <span>Admissions Office Open Daily</span>
+                <span>Admissions Office Open Mon – Sat</span>
               </div>
             </div>
+            <div className="bg-gray-50 border border-gray-200 rounded-2xl p-4 text-xs text-gray-700 space-y-1">
+              <p className="font-extrabold text-brand-charcoal">Landmark Directions:</p>
+              <p>
+                Turn off Namanga Road at Kitengela Town towards Milimani Estate. The school campus sits directly adjacent to the Milimani residential area, easily accessible by private car or school bus from Kitengela, Acacia, Yukos, and EPZ.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Embedded Google Map */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-white rounded-3xl border-2 border-gray-100 shadow-card overflow-hidden">
+          <div className="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-gray-100">
+            <div>
+              <span className="text-xs font-black uppercase text-brand-red tracking-wider">
+                Find Us on Google Maps
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-black text-brand-charcoal">
+                Milimani Kitengela Junior Academy Map
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-600 mt-1">
+                Next to Milimani Area, off Namanga Road, Kitengela, Kajiado County, Kenya
+              </p>
+            </div>
+            <a
+              href="https://maps.google.com/?q=Milimani+Kitengela+Junior+Academy,Kitengela,Kenya"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-brand-red hover:bg-brand-red-dark text-white font-bold text-xs px-5 py-3 rounded-full shadow-md transition-colors self-start sm:self-center"
+            >
+              <MapPin className="w-4 h-4 text-brand-yellow" />
+              <span>Get Google Maps Directions</span>
+            </a>
+          </div>
+          <div className="w-full h-[360px] sm:h-[420px] bg-gray-100">
+            <iframe
+              title="Milimani Kitengela Junior Academy Location Map in Kitengela, Kenya"
+              src="https://www.google.com/maps?q=Milimani+Kitengela+Junior+Academy,+Kitengela,+Kenya&output=embed"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
           </div>
         </div>
       </section>

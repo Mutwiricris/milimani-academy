@@ -72,11 +72,13 @@ export default function FaqPage() {
                   }`}
                 />
               </button>
-              {isOpen && (
-                <div className="px-6 pb-6 text-sm text-gray-600 border-t border-gray-100 leading-relaxed font-medium pt-3">
-                  {faq.a}
-                </div>
-              )}
+              <div
+                className={`px-6 pb-6 text-sm text-gray-600 border-t border-gray-100 leading-relaxed font-medium pt-3 ${
+                  isOpen ? "block" : "hidden"
+                }`}
+              >
+                {faq.a}
+              </div>
             </div>
           );
         })}

@@ -50,6 +50,7 @@ export function Header() {
         { name: "Mission & Vision", href: "/about" },
         { name: "Our Staff & Leadership", href: "/team" },
         { name: "Frequently Asked Questions", href: "/faq" },
+        { name: "News & CBC Guides", href: "/news" },
       ],
     },
     {
@@ -222,7 +223,7 @@ export function Header() {
             >
               <span className="absolute inset-0 w-full h-full bg-white/20 group-hover:translate-x-full transition-transform duration-500 ease-out -translate-x-full"></span>
               <Sparkles className="w-4 h-4 mr-2 text-brand-yellow animate-pulse" />
-              <span>Admissions 2026</span>
+              <span>Admissions 2027</span>
             </Link>
           </div>
 

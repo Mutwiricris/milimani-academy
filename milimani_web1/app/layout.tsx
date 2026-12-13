@@ -26,32 +26,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://milimaniacademy.sc.ke"),
   title: {
-    default: "Schools in Kitengela | Milimani Kitengela Junior Academy | Best Private CBC School",
-    template: "%s | Milimani Kitengela Junior Academy - Top School in Kitengela",
+    default: "Milimani Kitengela Junior Academy | Private CBC School in Kitengela",
+    template: "%s | Milimani Kitengela Junior Academy",
   },
   description:
-    "Looking for the best schools in Kitengela? Milimani Kitengela Junior Academy is a premier private CBC school offering Reception (3 yrs+, no uniform), Kindergarten (PP1 & PP2), Primary (Grade 1-6), and Junior Secondary School (Grade 7-9 JSS). Modern STEM labs, computer coding hub, safe bus fleet across Kitengela, and national chess champions. Admissions in progress for 2026. Call 0112 792 933.",
-  keywords: [
-    "schools in kitengela",
-    "best schools in kitengela",
-    "top schools in kitengela",
-    "private schools in kitengela",
-    "list of schools in kitengela",
-    "primary schools in kitengela",
-    "junior secondary schools in kitengela",
-    "CBC schools in kitengela",
-    "best kindergarten in kitengela",
-    "Milimani Kitengela Junior Academy",
-    "Milimani Academy Kitengela",
-    "Milimani School Kitengela",
-    "Kitengela school transport bus",
-    "affordable schools in kitengela",
-    "Milimani Academy fees",
-    "Milimani Academy admissions 2026",
-    "schools near Namanga Road Kitengela",
-    "National chess champions school Kenya",
-    "Milimani Kitengela campus photos",
-  ],
+    "Private CBC school in Kitengela for Reception (age 3+) to Grade 9 (JSS). Modern STEM & ICT labs, school bus transport, meals. 2027 admissions open. Call 0112 792 933.",
   authors: [{ name: "Milimani Kitengela Junior Academy", url: "https://milimaniacademy.sc.ke" }],
   creator: "Milimani Kitengela Junior Academy",
   publisher: "Milimani Kitengela Junior Academy",
@@ -73,9 +52,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Schools in Kitengela | Milimani Kitengela Junior Academy | Best Private CBC School",
+    title: "Milimani Kitengela Junior Academy | Private CBC School in Kitengela",
     description:
-      "Looking for the best schools in Kitengela? Milimani Kitengela Junior Academy is a top-rated private CBC school offering Reception (3 yrs+), Primary, and Junior Secondary (JSS). Tour our modern new phase campus, STEM labs, and safe bus fleet.",
+      "Private CBC school in Kitengela for Reception (age 3+) to Grade 9 (JSS). Modern STEM & ICT labs, school transport, meals. 2027 admissions open.",
     url: "https://milimaniacademy.sc.ke/",
     siteName: "Milimani Kitengela Junior Academy",
     locale: "en_KE",
@@ -133,9 +112,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Schools in Kitengela | Milimani Kitengela Junior Academy",
+    title: "Milimani Kitengela Junior Academy | Private CBC School in Kitengela",
     description:
-      "Premier private CBC school in Kitengela, Kajiado County. Reception (3 yrs+), Primary, and Junior Secondary (JSS). Admission in Progress for 2026.",
+      "Private CBC school in Kitengela for Reception (3 yrs+), Primary, and Junior Secondary (JSS). 2027 admissions open. Call 0112 792 933.",
     images: ["/milimani-photos/campus-building-wide.jpg"],
   },
   icons: {

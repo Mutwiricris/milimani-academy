@@ -224,9 +224,9 @@ export default function HomePage() {
               <span>Top-Rated Private School in Kitengela</span>
             </div>
 
-            <h2 className="text-3xl sm:text-5xl font-black text-brand-charcoal leading-tight">
-              One of the Best Schools in Kitengela for Holistic CBC Education
-            </h2>
+            <h1 className="text-3xl sm:text-5xl font-black text-brand-charcoal leading-tight">
+              Milimani Kitengela Junior Academy: Private CBC School in Kitengela
+            </h1>
 
             <p className="text-gray-700 text-base leading-relaxed font-medium">
               Searching for the top private schools in Kitengela? Milimani Kitengela Junior Academy is a premier private educational institution dedicated to providing qualitative, child-centred Competency-Based Curriculum (CBC) from Reception Class (3 yrs+) to Junior Secondary School (Grade 7-9 JSS).
@@ -659,11 +659,13 @@ export default function HomePage() {
                     }`}
                   />
                 </button>
-                {isOpen && (
-                  <div className="px-6 pb-6 text-sm text-gray-600 border-t border-gray-100 leading-relaxed font-medium pt-3">
-                    {faq.a}
-                  </div>
-                )}
+                <div
+                  className={`px-6 pb-6 text-sm text-gray-600 border-t border-gray-100 leading-relaxed font-medium pt-3 ${
+                    isOpen ? "block" : "hidden"
+                  }`}
+                >
+                  {faq.a}
+                </div>
               </div>
             );
           })}

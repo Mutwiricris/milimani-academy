@@ -466,7 +466,7 @@ export function JsonLd() {
         name: "How do parents apply for admissions at Milimani Kitengela Junior Academy?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Admissions are ongoing for 2026. Parents can apply online at https://milimaniacademy.sc.ke/admissions/, call +254 112 792 933, or visit the school for guided tours from Monday to Saturday.",
+          text: "Admissions are open for the 2027 academic year. Parents can apply online at https://milimaniacademy.sc.ke/admissions/, call +254 112 792 933, or visit the school for guided tours Monday to Friday (8:00 AM - 4:00 PM) and Saturdays (8:00 AM - 12:30 PM).",
         },
       },
     ],
@@ -477,7 +477,7 @@ export function JsonLd() {
     "@graph": [
       {
         "@type": "SiteNavigationElement",
-        name: "Admissions 2026",
+        name: "Admissions 2027",
         url: "https://milimaniacademy.sc.ke/admissions/",
       },
       {

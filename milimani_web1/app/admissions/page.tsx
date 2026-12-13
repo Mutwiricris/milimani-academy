@@ -51,7 +51,7 @@ export default function AdmissionsPage() {
       <section className="bg-gradient-red text-white py-14 px-4 text-center">
         <div className="max-w-4xl mx-auto space-y-3">
           <span className="bg-brand-yellow text-brand-charcoal text-xs font-black uppercase px-4 py-1.5 rounded-full">
-            Intake 2026
+            Intake 2027
           </span>
           <h1 className="text-4xl sm:text-6xl font-black uppercase tracking-tight">
             Admissions & Enrollment
@@ -95,6 +95,72 @@ export default function AdmissionsPage() {
               </p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* 2027 Fee Structure & Payment Guide */}
+      <section id="fees" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-white rounded-3xl border-2 border-gray-100 shadow-card p-8 sm:p-12 space-y-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-gray-100 pb-6">
+            <div className="space-y-2 max-w-2xl">
+              <span className="bg-brand-red/10 text-brand-red text-xs font-black uppercase px-3.5 py-1 rounded-full border border-brand-red/20">
+                2027 School Fees Overview
+              </span>
+              <h2 className="text-3xl font-black text-brand-charcoal">
+                Transparent &amp; Family-Friendly Fee Structure
+              </h2>
+              <p className="text-sm text-gray-600 font-medium">
+                Milimani Kitengela Junior Academy offers competitive private CBC tuition in Kitengela with flexible termly installment plans via M-Pesa Paybill or Bank Transfer.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href="https://wa.me/254112792933?text=Hello%20Milimani%20Kitengela%20Junior%20Academy%2C%20please%20share%20the%202027%20fee%20structure."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-brand-green hover:bg-emerald-700 text-white font-bold text-xs px-5 py-3 rounded-full shadow-md transition-colors"
+              >
+                <FileText className="w-4 h-4" />
+                <span>Request 2027 Fee Sheet (WhatsApp)</span>
+              </a>
+              <a
+                href="tel:+254112792933"
+                className="inline-flex items-center gap-2 bg-brand-charcoal hover:bg-gray-800 text-white font-bold text-xs px-5 py-3 rounded-full shadow-md transition-colors"
+              >
+                <Phone className="w-4 h-4 text-brand-yellow" />
+                <span>Call 0112 792 933</span>
+              </a>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="bg-gray-50 rounded-2xl p-6 border border-gray-100 space-y-2">
+              <h3 className="font-extrabold text-base text-brand-charcoal">Included in Tuition</h3>
+              <ul className="text-xs text-gray-600 space-y-1.5 font-medium">
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-green shrink-0" /><span>Full CBC classroom instruction &amp; assessments</span></li>
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-green shrink-0" /><span>ICT computer lab &amp; JSS science practicals</span></li>
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-green shrink-0" /><span>Library access &amp; core co-curricular clubs</span></li>
+              </ul>
+            </div>
+
+            <div className="bg-gray-50 rounded-2xl p-6 border border-gray-100 space-y-2">
+              <h3 className="font-extrabold text-base text-brand-charcoal">Optional Add-Ons</h3>
+              <ul className="text-xs text-gray-600 space-y-1.5 font-medium">
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-red shrink-0" /><span>School bus transport (priced by Kitengela zone)</span></li>
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-red shrink-0" /><span>Nutritious hot lunch &amp; morning milk program</span></li>
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-red shrink-0" /><span>Specialized swimming, skating &amp; music lessons</span></li>
+              </ul>
+            </div>
+
+            <div className="bg-gray-50 rounded-2xl p-6 border border-gray-100 space-y-2">
+              <h3 className="font-extrabold text-base text-brand-charcoal">Flexible Payment Plans</h3>
+              <ul className="text-xs text-gray-600 space-y-1.5 font-medium">
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-blue shrink-0" /><span>Termly installment schedules available</span></li>
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-blue shrink-0" /><span>Pay easily via M-Pesa, Bank Transfer, or Cash</span></li>
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-brand-blue shrink-0" /><span>No uniform required for 3-year-old Reception Class</span></li>
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 

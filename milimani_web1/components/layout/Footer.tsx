@@ -33,7 +33,7 @@ export function Footer() {
         <div className="bg-slate-800/80 rounded-2xl p-6 sm:p-8 mb-12 border border-slate-700/60 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left space-y-1">
             <span className="text-xs font-semibold text-red-400 uppercase tracking-wider">
-              Admission in Progress 2026
+              Admission in Progress 2027
             </span>
             <h3 className="text-xl sm:text-2xl font-bold text-white">
               Enroll Your Child at Milimani Academy Today
@@ -89,7 +89,7 @@ export function Footer() {
             <div className="space-y-2 text-xs text-slate-400">
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
-                <span>Next to Milimani Area, Kitengela</span>
+                <span>Next to Milimani Area, off Namanga Road, Kitengela, Kajiado County</span>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-red-500 shrink-0" />
@@ -106,6 +106,37 @@ export function Footer() {
                   milimanijuniorkitengela@gmail.com
                 </a>
               </div>
+            </div>
+
+            {/* Social & Local Profile Links */}
+            <div className="flex flex-wrap items-center gap-2 pt-2">
+              <a
+                href="https://www.facebook.com/milimanikitengelajunioracademy"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Milimani Kitengela Junior Academy on Facebook"
+                className="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-blue-700 text-slate-200 hover:text-white text-xs font-semibold px-3 py-1.5 rounded-lg border border-slate-700 transition-colors"
+              >
+                <span>Facebook</span>
+              </a>
+              <a
+                href="https://wa.me/254112792933?text=Hello%20Milimani%20Kitengela%20Junior%20Academy%2C%20I%20would%20like%20to%20inquire%20about%202027%20admissions%20and%20fees."
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp Milimani Kitengela Junior Academy"
+                className="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-emerald-700 text-slate-200 hover:text-white text-xs font-semibold px-3 py-1.5 rounded-lg border border-slate-700 transition-colors"
+              >
+                <span>WhatsApp</span>
+              </a>
+              <a
+                href="https://maps.google.com/?q=Milimani+Kitengela+Junior+Academy,Kitengela,Kenya"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Milimani Kitengela Junior Academy on Google Maps"
+                className="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-red-700 text-slate-200 hover:text-white text-xs font-semibold px-3 py-1.5 rounded-lg border border-slate-700 transition-colors"
+              >
+                <span>Google Maps</span>
+              </a>
             </div>
           </div>
 
@@ -172,6 +203,11 @@ export function Footer() {
               <li>
                 <Link href="/gallery" className="hover:text-white transition-colors">
                   Milimani Photo Gallery
+                </Link>
+              </li>
+              <li>
+                <Link href="/news" className="hover:text-white transition-colors">
+                  News &amp; CBC Parent Guides
                 </Link>
               </li>
               <li>

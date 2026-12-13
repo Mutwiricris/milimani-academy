@@ -566,6 +566,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://milimaniacademy.sc.ke/news/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://milimaniacademy.sc.ke/contact/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>

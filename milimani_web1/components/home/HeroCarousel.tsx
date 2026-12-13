@@ -63,7 +63,7 @@ const slides: SlideData[] = [
     line1: "Gentle start for",
     highlightWord: "young",
     line2: "learners from 3 yrs",
-    subtitle: "No School Uniform Needed for 3-Year-Olds. Admission In Progress for 2026",
+    subtitle: "No School Uniform Needed for 3-Year-Olds. 2027 Admissions Now Open",
     ctaText: "ENROLL NOW",
     ctaLink: "/admissions",
     imageAlt: "Milimani Kitengela Junior Academy early childhood adventure play park and slides in Kitengela, Kenya",
@@ -223,13 +223,13 @@ export function HeroCarousel() {
               </div>
             )}
 
-            <h1 className="text-3xl sm:text-5xl lg:text-7xl font-black uppercase tracking-tight leading-tight sm:leading-none drop-shadow-lg text-white">
+            <p className="text-3xl sm:text-5xl lg:text-7xl font-black uppercase tracking-tight leading-tight sm:leading-none drop-shadow-lg text-white">
               {currentSlide.line1}{" "}
               <span className="text-brand-yellow underline decoration-brand-red underline-offset-4">
                 {currentSlide.highlightWord}
               </span>{" "}
               {currentSlide.line2}
-            </h1>
+            </p>
 
             <p className="text-sm sm:text-lg lg:text-xl font-medium text-gray-200 tracking-wide max-w-2xl mx-auto drop-shadow-md">
               {currentSlide.subtitle}
