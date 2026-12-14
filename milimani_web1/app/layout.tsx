@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { WhatsAppChatWidget } from "@/components/ui/WhatsAppChatWidget";
 
 const lexend = Lexend({
   subsets: ["latin"],
@@ -144,7 +145,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${lexend.variable} ${inter.variable}`}>
+    <html lang="en" className={`${lexend.variable} ${inter.variable}`} suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
@@ -154,10 +155,11 @@ export default function RootLayout({
         <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
         <JsonLd />
       </head>
-      <body className="flex flex-col min-h-screen font-sans bg-brand-cream text-brand-charcoal antialiased">
+      <body suppressHydrationWarning className="flex flex-col min-h-screen font-sans bg-brand-cream text-brand-charcoal antialiased">
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
+        <WhatsAppChatWidget />
       </body>
     </html>
   );
